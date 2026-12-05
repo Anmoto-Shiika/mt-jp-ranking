@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:42:41.920Z",
+ "updatedAt": "2026-12-05T12:45:32.263Z",
  "players": [
   {
    "name": "yutatype",
@@ -1337,6 +1337,39 @@
       "consistency": 54.56,
       "timestamp": 1726500129766
      },
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "Healer.O",
+   "alias": "Healer.O",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 88.78,
+      "acc": 98.25,
+      "raw": 88.78,
+      "consistency": 73.34,
+      "timestamp": 1738929673743
+     },
+     "30": {
+      "wpm": 91.14,
+      "acc": 98.7,
+      "raw": 91.14,
+      "consistency": 85.71,
+      "timestamp": 1682757312623
+     },
+     "60": null,
+     "120": null
+    },
+    "words": {
+     "10": null,
+     "25": null,
      "50": null,
      "100": null
     }
