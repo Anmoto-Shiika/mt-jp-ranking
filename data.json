@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:57:55.324Z",
+ "updatedAt": "2026-12-05T13:02:26.454Z",
  "players": [
   {
    "name": "yutatype",
@@ -1479,6 +1479,51 @@
    "ok": true,
    "discordId": "982995805935906887",
    "discordAvatar": "a2643156ba31f3f527dfc358361375e3"
+  },
+  {
+   "name": "miyagawa",
+   "alias": "Tatsuhiko Miyagawa",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 158.4,
+      "acc": 100,
+      "raw": 158.4,
+      "consistency": 91.17,
+      "timestamp": 1690142540529
+     },
+     "30": {
+      "wpm": 136.37,
+      "acc": 99.13,
+      "raw": 138.37,
+      "consistency": 83.9,
+      "timestamp": 1618641390220
+     },
+     "60": {
+      "wpm": 123.59,
+      "acc": 97.65,
+      "raw": 126.79,
+      "consistency": 76.9,
+      "timestamp": 1718583273899
+     },
+     "120": null
+    },
+    "words": {
+     "10": null,
+     "25": null,
+     "50": {
+      "wpm": 111.22,
+      "acc": 96.27,
+      "raw": 114.74,
+      "consistency": 79.21,
+      "timestamp": 1613157215773
+     },
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
   }
  ]
 }
