@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:05:55.098Z",
+ "updatedAt": "2026-12-05T13:10:30.355Z",
  "players": [
   {
    "name": "yutatype",
@@ -1576,6 +1576,39 @@
       "raw": 127.51,
       "consistency": 82.41,
       "timestamp": 1644751870627
+     },
+     "60": null,
+     "120": null
+    },
+    "words": {
+     "10": null,
+     "25": null,
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "w_h",
+   "alias": "W/H",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 165.38,
+      "acc": 100,
+      "raw": 165.38,
+      "consistency": 86.72,
+      "timestamp": 1682764329028
+     },
+     "30": {
+      "wpm": 140.4,
+      "acc": 98.34,
+      "raw": 140.4,
+      "consistency": 68.71,
+      "timestamp": 1682821270178
      },
      "60": null,
      "120": null
