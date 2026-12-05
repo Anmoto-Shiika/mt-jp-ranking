@@ -16,7 +16,11 @@ for (const line of (await readFile("players.txt", "utf8")).split(/\r?\n/)) {
   const [name, ...rest] = t.split(/\s+/);
   if (seen.has(name.toLowerCase())) continue;
   seen.add(name.toLowerCase());
-  entries.push({ name, alias: rest.join(" ").replace(/^[(（]|[)）]$/g, "").trim() });
+  let alias = rest.join(" ").trim();
+  // 全体が括弧で囲まれているときだけ外す（途中の括弧はそのまま）
+  const wrap = alias.match(/^[(（](.*)[)）]$/);
+  if (wrap && !/[()（）]/.test(wrap[1])) alias = wrap[1].trim();
+  entries.push({ name, alias });
 }
 
 const prev = {};
