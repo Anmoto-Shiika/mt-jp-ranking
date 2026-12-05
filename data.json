@@ -1,29 +1,45 @@
 {
- "updatedAt": "2026-12-05T11:56:42.861Z",
+ "updatedAt": "2026-12-05T12:11:39.407Z",
  "players": [
   {
    "name": "yutatype",
+   "alias": "ゆたゆた",
    "pb": {
-    "15": {
-     "wpm": 217.31,
-     "acc": 98.55,
-     "raw": 220.51,
-     "consistency": 88.29,
-     "timestamp": 1795422557186
+    "time": {
+     "15": {
+      "wpm": 217.31,
+      "acc": 98.55,
+      "raw": 220.51,
+      "consistency": 88.29,
+      "timestamp": 1795422557186
+     },
+     "30": {
+      "wpm": 188.34,
+      "acc": 97.58,
+      "raw": 197.93,
+      "consistency": 84.5,
+      "timestamp": 1782127481311
+     },
+     "60": {
+      "wpm": 183.77,
+      "acc": 96.09,
+      "raw": 194.37,
+      "consistency": 85.1,
+      "timestamp": 1794704426190
+     },
+     "120": null
     },
-    "30": {
-     "wpm": 188.34,
-     "acc": 97.58,
-     "raw": 197.93,
-     "consistency": 84.5,
-     "timestamp": 1782127481311
-    },
-    "60": {
-     "wpm": 183.77,
-     "acc": 96.09,
-     "raw": 194.37,
-     "consistency": 85.1,
-     "timestamp": 1794704426190
+    "words": {
+     "10": {
+      "wpm": 259.84,
+      "acc": 100,
+      "raw": 259.84,
+      "consistency": 88.14,
+      "timestamp": 1789368929817
+     },
+     "25": null,
+     "50": null,
+     "100": null
     }
    },
    "ok": true,
@@ -32,27 +48,49 @@
   },
   {
    "name": "iwant1000kpminjp",
+   "alias": "how186wpm(c2d2",
    "pb": {
-    "15": {
-     "wpm": 207.86,
-     "acc": 99.25,
-     "raw": 214.26,
-     "consistency": 90.02,
-     "timestamp": 1795071590291
+    "time": {
+     "15": {
+      "wpm": 207.86,
+      "acc": 99.25,
+      "raw": 214.26,
+      "consistency": 90.02,
+      "timestamp": 1795071590291
+     },
+     "30": {
+      "wpm": 179.54,
+      "acc": 97.23,
+      "raw": 187.54,
+      "consistency": 87.12,
+      "timestamp": 1791796774668
+     },
+     "60": {
+      "wpm": 167.94,
+      "acc": 91.56,
+      "raw": 194.14,
+      "consistency": 82.8,
+      "timestamp": 1796380657346
+     },
+     "120": null
     },
-    "30": {
-     "wpm": 179.54,
-     "acc": 97.23,
-     "raw": 187.54,
-     "consistency": 87.12,
-     "timestamp": 1791796774668
-    },
-    "60": {
-     "wpm": 167.94,
-     "acc": 91.56,
-     "raw": 194.14,
-     "consistency": 82.8,
-     "timestamp": 1796380657346
+    "words": {
+     "10": {
+      "wpm": 231.41,
+      "acc": 100,
+      "raw": 231.41,
+      "consistency": 48.44,
+      "timestamp": 1764484189418
+     },
+     "25": null,
+     "50": {
+      "wpm": 142.1,
+      "acc": 94.23,
+      "raw": 156.8,
+      "consistency": 72.55,
+      "timestamp": 1756102023531
+     },
+     "100": null
     }
    },
    "ok": true,
@@ -61,27 +99,49 @@
   },
   {
    "name": "kameo",
+   "alias": "あんもと",
    "pb": {
-    "15": {
-     "wpm": 197.47,
-     "acc": 96.96,
-     "raw": 210.26,
-     "consistency": 91.2,
-     "timestamp": 1796466512512
+    "time": {
+     "15": {
+      "wpm": 197.47,
+      "acc": 96.96,
+      "raw": 210.26,
+      "consistency": 91.2,
+      "timestamp": 1796466512512
+     },
+     "30": {
+      "wpm": 187.14,
+      "acc": 98.96,
+      "raw": 191.54,
+      "consistency": 88.17,
+      "timestamp": 1644647002885
+     },
+     "60": {
+      "wpm": 176.17,
+      "acc": 98.55,
+      "raw": 179.37,
+      "consistency": 88.85,
+      "timestamp": 1644093438766
+     },
+     "120": {
+      "wpm": 161.69,
+      "acc": 99.33,
+      "raw": 162.99,
+      "consistency": 85.82,
+      "timestamp": 1644739444634
+     }
     },
-    "30": {
-     "wpm": 187.14,
-     "acc": 98.96,
-     "raw": 191.54,
-     "consistency": 88.17,
-     "timestamp": 1644647002885
-    },
-    "60": {
-     "wpm": 176.17,
-     "acc": 98.55,
-     "raw": 179.37,
-     "consistency": 88.85,
-     "timestamp": 1644093438766
+    "words": {
+     "10": {
+      "wpm": 240,
+      "acc": 100,
+      "raw": 240,
+      "consistency": 57.88,
+      "timestamp": 1644585029502
+     },
+     "25": null,
+     "50": null,
+     "100": null
     }
    },
    "ok": true,
@@ -90,27 +150,49 @@
   },
   {
    "name": "unused_HAL",
+   "alias": "",
    "pb": {
-    "15": {
-     "wpm": 178.96,
-     "acc": 96.17,
-     "raw": 187.75,
-     "consistency": 89.66,
-     "timestamp": 1796466979681
+    "time": {
+     "15": {
+      "wpm": 178.96,
+      "acc": 96.17,
+      "raw": 187.75,
+      "consistency": 89.66,
+      "timestamp": 1796466979681
+     },
+     "30": {
+      "wpm": 157.15,
+      "acc": 96.15,
+      "raw": 165.94,
+      "consistency": 83.37,
+      "timestamp": 1792749061696
+     },
+     "60": {
+      "wpm": 138.6,
+      "acc": 93.6,
+      "raw": 155.4,
+      "consistency": 77.89,
+      "timestamp": 1796467672237
+     },
+     "120": null
     },
-    "30": {
-     "wpm": 157.15,
-     "acc": 96.15,
-     "raw": 165.94,
-     "consistency": 83.37,
-     "timestamp": 1792749061696
-    },
-    "60": {
-     "wpm": 138.6,
-     "acc": 93.6,
-     "raw": 155.4,
-     "consistency": 77.89,
-     "timestamp": 1796467672237
+    "words": {
+     "10": {
+      "wpm": 191.91,
+      "acc": 100,
+      "raw": 191.91,
+      "consistency": 64.86,
+      "timestamp": 1753518803714
+     },
+     "25": {
+      "wpm": 140.09,
+      "acc": 98.33,
+      "raw": 146.18,
+      "consistency": 85.37,
+      "timestamp": 1757382255596
+     },
+     "50": null,
+     "100": null
     }
    },
    "ok": true,
@@ -119,27 +201,49 @@
   },
   {
    "name": "dvoraker",
+   "alias": "司",
    "pb": {
-    "15": {
-     "wpm": 232.8,
-     "acc": 99.66,
-     "raw": 236,
-     "consistency": 91.56,
-     "timestamp": 1689066779086
+    "time": {
+     "15": {
+      "wpm": 232.8,
+      "acc": 99.66,
+      "raw": 236,
+      "consistency": 91.56,
+      "timestamp": 1689066779086
+     },
+     "30": {
+      "wpm": 200,
+      "acc": 97.53,
+      "raw": 210.4,
+      "consistency": 91.45,
+      "timestamp": 1683796806136
+     },
+     "60": {
+      "wpm": 200.59,
+      "acc": 98.84,
+      "raw": 206.59,
+      "consistency": 89.93,
+      "timestamp": 1691482234444
+     },
+     "120": {
+      "wpm": 170.89,
+      "acc": 97.96,
+      "raw": 174.59,
+      "consistency": 78.4,
+      "timestamp": 1684248781520
+     }
     },
-    "30": {
-     "wpm": 200,
-     "acc": 97.53,
-     "raw": 210.4,
-     "consistency": 91.45,
-     "timestamp": 1683796806136
-    },
-    "60": {
-     "wpm": 200.59,
-     "acc": 98.84,
-     "raw": 206.59,
-     "consistency": 89.93,
-     "timestamp": 1691482234444
+    "words": {
+     "10": {
+      "wpm": 270.69,
+      "acc": 100,
+      "raw": 270.69,
+      "consistency": 43.31,
+      "timestamp": 1693601848246
+     },
+     "25": null,
+     "50": null,
+     "100": null
     }
    },
    "ok": true,
@@ -148,27 +252,67 @@
   },
   {
    "name": "RRRaiu",
+   "alias": "Raiu",
    "pb": {
-    "15": {
-     "wpm": 161.53,
-     "acc": 100,
-     "raw": 161.53,
-     "consistency": 88.86,
-     "timestamp": 1722776108486
+    "time": {
+     "15": {
+      "wpm": 161.53,
+      "acc": 100,
+      "raw": 161.53,
+      "consistency": 88.86,
+      "timestamp": 1722776108486
+     },
+     "30": {
+      "wpm": 137.99,
+      "acc": 94.44,
+      "raw": 158.39,
+      "consistency": 91.38,
+      "timestamp": 1730032229332
+     },
+     "60": {
+      "wpm": 134.58,
+      "acc": 91.93,
+      "raw": 160.97,
+      "consistency": 83.6,
+      "timestamp": 1795571654539
+     },
+     "120": {
+      "wpm": 97.5,
+      "acc": 86.92,
+      "raw": 130,
+      "consistency": 78.57,
+      "timestamp": 1724777714293
+     }
     },
-    "30": {
-     "wpm": 137.99,
-     "acc": 94.44,
-     "raw": 158.39,
-     "consistency": 91.38,
-     "timestamp": 1730032229332
-    },
-    "60": {
-     "wpm": 134.58,
-     "acc": 91.93,
-     "raw": 160.97,
-     "consistency": 83.6,
-     "timestamp": 1795571654539
+    "words": {
+     "10": {
+      "wpm": 214.13,
+      "acc": 100,
+      "raw": 214.13,
+      "consistency": 95.64,
+      "timestamp": 1785986963909
+     },
+     "25": {
+      "wpm": 139.55,
+      "acc": 93.16,
+      "raw": 155.5,
+      "consistency": 67.11,
+      "timestamp": 1722778085429
+     },
+     "50": {
+      "wpm": 110.75,
+      "acc": 90.48,
+      "raw": 149.24,
+      "consistency": 78.79,
+      "timestamp": 1732789358893
+     },
+     "100": {
+      "wpm": 97.82,
+      "acc": 85.58,
+      "raw": 132.52,
+      "consistency": 78.47,
+      "timestamp": 1732789324174
+     }
     }
    },
    "ok": true,
@@ -177,27 +321,49 @@
   },
   {
    "name": "Jaku_1023",
+   "alias": "Jaku",
    "pb": {
-    "15": {
-     "wpm": 145.6,
-     "acc": 100,
-     "raw": 145.6,
-     "consistency": 84.11,
-     "timestamp": 1780641678477
+    "time": {
+     "15": {
+      "wpm": 145.6,
+      "acc": 100,
+      "raw": 145.6,
+      "consistency": 84.11,
+      "timestamp": 1780641678477
+     },
+     "30": {
+      "wpm": 118.44,
+      "acc": 99.66,
+      "raw": 118.44,
+      "consistency": 84.94,
+      "timestamp": 1771591710768
+     },
+     "60": {
+      "wpm": 103.58,
+      "acc": 94.13,
+      "raw": 112.98,
+      "consistency": 69.68,
+      "timestamp": 1788154398927
+     },
+     "120": null
     },
-    "30": {
-     "wpm": 118.44,
-     "acc": 99.66,
-     "raw": 118.44,
-     "consistency": 84.94,
-     "timestamp": 1771591710768
-    },
-    "60": {
-     "wpm": 103.58,
-     "acc": 94.13,
-     "raw": 112.98,
-     "consistency": 69.68,
-     "timestamp": 1788154398927
+    "words": {
+     "10": {
+      "wpm": 167.81,
+      "acc": 100,
+      "raw": 167.81,
+      "consistency": 88.54,
+      "timestamp": 1780661169440
+     },
+     "25": {
+      "wpm": 133.66,
+      "acc": 99.28,
+      "raw": 133.66,
+      "consistency": 75.34,
+      "timestamp": 1772028498788
+     },
+     "50": null,
+     "100": null
     }
    },
    "ok": true,
@@ -206,27 +372,67 @@
   },
   {
    "name": "TK_Lab_",
+   "alias": "",
    "pb": {
-    "15": {
-     "wpm": 103.16,
-     "acc": 100,
-     "raw": 103.16,
-     "consistency": 88.93,
-     "timestamp": 1708753064189
+    "time": {
+     "15": {
+      "wpm": 103.16,
+      "acc": 100,
+      "raw": 103.16,
+      "consistency": 88.93,
+      "timestamp": 1708753064189
+     },
+     "30": {
+      "wpm": 100.39,
+      "acc": 100,
+      "raw": 100.39,
+      "consistency": 86.73,
+      "timestamp": 1773404985287
+     },
+     "60": {
+      "wpm": 90.4,
+      "acc": 100,
+      "raw": 90.4,
+      "consistency": 81.47,
+      "timestamp": 1773746043608
+     },
+     "120": {
+      "wpm": 82.49,
+      "acc": 100,
+      "raw": 82.49,
+      "consistency": 79.13,
+      "timestamp": 1717834085382
+     }
     },
-    "30": {
-     "wpm": 100.39,
-     "acc": 100,
-     "raw": 100.39,
-     "consistency": 86.73,
-     "timestamp": 1773404985287
-    },
-    "60": {
-     "wpm": 90.4,
-     "acc": 100,
-     "raw": 90.4,
-     "consistency": 81.47,
-     "timestamp": 1773746043608
+    "words": {
+     "10": {
+      "wpm": 116.32,
+      "acc": 100,
+      "raw": 116.32,
+      "consistency": 78.43,
+      "timestamp": 1717824153699
+     },
+     "25": {
+      "wpm": 103.15,
+      "acc": 100,
+      "raw": 103.15,
+      "consistency": 82.5,
+      "timestamp": 1708096801069
+     },
+     "50": {
+      "wpm": 99.98,
+      "acc": 100,
+      "raw": 99.98,
+      "consistency": 77.86,
+      "timestamp": 1773740256776
+     },
+     "100": {
+      "wpm": 86.68,
+      "acc": 100,
+      "raw": 86.68,
+      "consistency": 76.07,
+      "timestamp": 1773751689742
+     }
     }
    },
    "ok": true,
@@ -235,27 +441,67 @@
   },
   {
    "name": "tekihei2317",
+   "alias": "鉄馬",
    "pb": {
-    "15": {
-     "wpm": 179.31,
-     "acc": 98.25,
-     "raw": 183.31,
-     "consistency": 93.46,
-     "timestamp": 1775462866327
+    "time": {
+     "15": {
+      "wpm": 179.31,
+      "acc": 98.25,
+      "raw": 183.31,
+      "consistency": 93.46,
+      "timestamp": 1775462866327
+     },
+     "30": {
+      "wpm": 165.2,
+      "acc": 97.89,
+      "raw": 170.8,
+      "consistency": 89.95,
+      "timestamp": 1780484072605
+     },
+     "60": {
+      "wpm": 156.83,
+      "acc": 98.51,
+      "raw": 160.83,
+      "consistency": 84.23,
+      "timestamp": 1780486632683
+     },
+     "120": {
+      "wpm": 140.5,
+      "acc": 99.09,
+      "raw": 142.1,
+      "consistency": 80.79,
+      "timestamp": 1767169684234
+     }
     },
-    "30": {
-     "wpm": 165.2,
-     "acc": 97.89,
-     "raw": 170.8,
-     "consistency": 89.95,
-     "timestamp": 1780484072605
-    },
-    "60": {
-     "wpm": 156.83,
-     "acc": 98.51,
-     "raw": 160.83,
-     "consistency": 84.23,
-     "timestamp": 1780486632683
+    "words": {
+     "10": {
+      "wpm": 172.53,
+      "acc": 100,
+      "raw": 172.53,
+      "consistency": 94.41,
+      "timestamp": 1766476898045
+     },
+     "25": {
+      "wpm": 145.78,
+      "acc": 98.33,
+      "raw": 154.82,
+      "consistency": 77.33,
+      "timestamp": 1766485289118
+     },
+     "50": {
+      "wpm": 136.5,
+      "acc": 99.23,
+      "raw": 136.5,
+      "consistency": 86.05,
+      "timestamp": 1762654007374
+     },
+     "100": {
+      "wpm": 122.77,
+      "acc": 99.07,
+      "raw": 122.77,
+      "consistency": 77.55,
+      "timestamp": 1762654294168
+     }
     }
    },
    "ok": true,
@@ -264,27 +510,67 @@
   },
   {
    "name": "dqmaniac",
+   "alias": "",
    "pb": {
-    "15": {
-     "wpm": 167.11,
-     "acc": 100,
-     "raw": 167.11,
-     "consistency": 90.96,
-     "timestamp": 1682850635150
+    "time": {
+     "15": {
+      "wpm": 167.11,
+      "acc": 100,
+      "raw": 167.11,
+      "consistency": 90.96,
+      "timestamp": 1682850635150
+     },
+     "30": {
+      "wpm": 162,
+      "acc": 100,
+      "raw": 162,
+      "consistency": 85.72,
+      "timestamp": 1659853382139
+     },
+     "60": {
+      "wpm": 143.58,
+      "acc": 100,
+      "raw": 143.58,
+      "consistency": 87.51,
+      "timestamp": 1680520007236
+     },
+     "120": {
+      "wpm": 125.79,
+      "acc": 100,
+      "raw": 125.79,
+      "consistency": 83.85,
+      "timestamp": 1682746217573
+     }
     },
-    "30": {
-     "wpm": 162,
-     "acc": 100,
-     "raw": 162,
-     "consistency": 85.72,
-     "timestamp": 1659853382139
-    },
-    "60": {
-     "wpm": 143.58,
-     "acc": 100,
-     "raw": 143.58,
-     "consistency": 87.51,
-     "timestamp": 1680520007236
+    "words": {
+     "10": {
+      "wpm": 187.73,
+      "acc": 100,
+      "raw": 187.73,
+      "consistency": 63.07,
+      "timestamp": 1682850909532
+     },
+     "25": {
+      "wpm": 170.35,
+      "acc": 100,
+      "raw": 170.35,
+      "consistency": 84.47,
+      "timestamp": 1682851295372
+     },
+     "50": {
+      "wpm": 156.6,
+      "acc": 100,
+      "raw": 156.6,
+      "consistency": 76.64,
+      "timestamp": 1682851582488
+     },
+     "100": {
+      "wpm": 139.45,
+      "acc": 100,
+      "raw": 139.45,
+      "consistency": 68.79,
+      "timestamp": 1682753112421
+     }
     }
    },
    "ok": true,
@@ -293,27 +579,67 @@
   },
   {
    "name": "Teru",
+   "alias": "テル",
    "pb": {
-    "15": {
-     "wpm": 207.06,
-     "acc": 99.62,
-     "raw": 208.66,
-     "consistency": 89.14,
-     "timestamp": 1682686311138
+    "time": {
+     "15": {
+      "wpm": 207.06,
+      "acc": 99.62,
+      "raw": 208.66,
+      "consistency": 89.14,
+      "timestamp": 1682686311138
+     },
+     "30": {
+      "wpm": 199.6,
+      "acc": 100,
+      "raw": 199.6,
+      "consistency": 89.65,
+      "timestamp": 1682686921052
+     },
+     "60": {
+      "wpm": 188.4,
+      "acc": 98.13,
+      "raw": 192.4,
+      "consistency": 86.22,
+      "timestamp": 1644653408187
+     },
+     "120": {
+      "wpm": 182.3,
+      "acc": 99.57,
+      "raw": 182.9,
+      "consistency": 85.56,
+      "timestamp": 1682686003360
+     }
     },
-    "30": {
-     "wpm": 199.6,
-     "acc": 100,
-     "raw": 199.6,
-     "consistency": 89.65,
-     "timestamp": 1682686921052
-    },
-    "60": {
-     "wpm": 188.4,
-     "acc": 98.13,
-     "raw": 192.4,
-     "consistency": 86.22,
-     "timestamp": 1644653408187
+    "words": {
+     "10": {
+      "wpm": 191.84,
+      "acc": 100,
+      "raw": 191.84,
+      "consistency": 99.75,
+      "timestamp": 1682571686632
+     },
+     "25": {
+      "wpm": 189.78,
+      "acc": 97.79,
+      "raw": 198.54,
+      "consistency": 75.55,
+      "timestamp": 1682571709987
+     },
+     "50": {
+      "wpm": 190.72,
+      "acc": 98.83,
+      "raw": 196.06,
+      "consistency": 89.07,
+      "timestamp": 1682675111311
+     },
+     "100": {
+      "wpm": 188.64,
+      "acc": 99.06,
+      "raw": 190.44,
+      "consistency": 86.63,
+      "timestamp": 1682675323830
+     }
     }
    },
    "ok": true,
@@ -322,27 +648,121 @@
   },
   {
    "name": "orekami",
+   "alias": "俺は神様なのであーる",
    "pb": {
-    "15": {
-     "wpm": 206.13,
-     "acc": 100,
-     "raw": 206.13,
-     "consistency": 90.23,
-     "timestamp": 1796398026269
+    "time": {
+     "15": {
+      "wpm": 206.13,
+      "acc": 100,
+      "raw": 206.13,
+      "consistency": 90.23,
+      "timestamp": 1796398026269
+     },
+     "30": {
+      "wpm": 187.08,
+      "acc": 98.12,
+      "raw": 191.47,
+      "consistency": 87.95,
+      "timestamp": 1792300422365
+     },
+     "60": {
+      "wpm": 172.37,
+      "acc": 98.75,
+      "raw": 176.37,
+      "consistency": 86.78,
+      "timestamp": 1781929443075
+     },
+     "120": {
+      "wpm": 157.4,
+      "acc": 98.18,
+      "raw": 164.2,
+      "consistency": 82.18,
+      "timestamp": 1792295424132
+     }
     },
-    "30": {
-     "wpm": 187.08,
-     "acc": 98.12,
-     "raw": 191.47,
-     "consistency": 87.95,
-     "timestamp": 1792300422365
+    "words": {
+     "10": {
+      "wpm": 240,
+      "acc": 100,
+      "raw": 240,
+      "consistency": 80,
+      "timestamp": 1781328574985
+     },
+     "25": {
+      "wpm": 212.96,
+      "acc": 100,
+      "raw": 212.96,
+      "consistency": 87.51,
+      "timestamp": 1783604018384
+     },
+     "50": {
+      "wpm": 188.17,
+      "acc": 95.88,
+      "raw": 205.91,
+      "consistency": 90.54,
+      "timestamp": 1792294979812
+     },
+     "100": {
+      "wpm": 175.78,
+      "acc": 99.23,
+      "raw": 180.28,
+      "consistency": 88.13,
+      "timestamp": 1792294801919
+     }
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "KAGEROUtyping",
+   "alias": "KAGEROU",
+   "pb": {
+    "time": {
+     "15": null,
+     "30": null,
+     "60": null,
+     "120": null
     },
-    "60": {
-     "wpm": 172.37,
-     "acc": 98.75,
-     "raw": 176.37,
-     "consistency": 86.78,
-     "timestamp": 1781929443075
+    "words": {
+     "10": {
+      "wpm": 174.02,
+      "acc": 100,
+      "raw": 174.02,
+      "consistency": 91.3,
+      "timestamp": 1796472354322
+     },
+     "25": null,
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "medetai",
+   "alias": "paraphrohn",
+   "pb": {
+    "time": {
+     "15": null,
+     "30": null,
+     "60": {
+      "wpm": 142.39,
+      "acc": 96.4,
+      "raw": 146.59,
+      "consistency": 79.03,
+      "timestamp": 1768131559983
+     },
+     "120": null
+    },
+    "words": {
+     "10": null,
+     "25": null,
+     "50": null,
+     "100": null
     }
    },
    "ok": true,
