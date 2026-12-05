@@ -42,8 +42,8 @@ button,input{font:inherit}
 .head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:6px 0 14px}
 h1{font-size:clamp(22px,3vw,30px);font-weight:400;margin:0;line-height:1.1}
 .upd{color:var(--sub);font-size:12px}
-.tabs{display:none;gap:8px;margin-bottom:14px}
-.tables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-bottom:28px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tbl{max-width:900px;padding-bottom:28px}
 .title{display:flex;justify-content:space-between;align-items:baseline;color:var(--sub);font-size:20px;margin:0 0 6px;padding:0 4px}
 .title b{color:var(--text);font-weight:400}
 .sc{overflow-x:auto}
@@ -63,7 +63,6 @@ td .s,th .s{display:block;color:var(--sub);font-size:12px}
 .av{width:24px;height:24px;border-radius:50%;flex:none;background:var(--sub);display:grid;place-items:center;color:var(--bg);font-size:12px;overflow:hidden}
 .av img{width:100%;height:100%;object-fit:cover}
 .none td{text-align:center!important;color:var(--sub);background:none!important;padding:28px}
-@media(max-width:900px){.tables{grid-template-columns:minmax(0,1fr)}.tabs{display:flex}.tbl[hidden-s]{display:none}}
 @media(max-width:520px){.dt,.rw{display:none}table{font-size:13px}td,th{padding:7px 6px}}
 footer{color:var(--sub);font-size:12px;padding:8px 0 36px;line-height:1.8}
 footer a{text-decoration:underline}
@@ -75,12 +74,13 @@ footer a{text-decoration:underline}
   </div>
   <div class="tabs" role="tablist">
     <button class="btn" data-m="15" role="tab">time 15</button>
+    <button class="btn" data-m="30" role="tab">time 30</button>
     <button class="btn" data-m="60" role="tab">time 60</button>
   </div>
-  <div class="tables">
-    <section class="tbl" data-m="15"><div class="title"><b>Time 15</b><span id="n15"></span></div><div class="sc"><table><thead><tr><th>#</th><th>name</th><th>wpm<span class="s">accuracy</span></th><th class="rw">raw<span class="s">consistency</span></th><th class="dt">date</th></tr></thead><tbody id="b15"></tbody></table></div></section>
-    <section class="tbl" data-m="60"><div class="title"><b>Time 60</b><span id="n60"></span></div><div class="sc"><table><thead><tr><th>#</th><th>name</th><th>wpm<span class="s">accuracy</span></th><th class="rw">raw<span class="s">consistency</span></th><th class="dt">date</th></tr></thead><tbody id="b60"></tbody></table></div></section>
-  </div>
+  <section class="tbl">
+    <div class="title"><b id="ttl">Time 60</b><span id="cnt"></span></div>
+    <div class="sc"><table><thead><tr><th>#</th><th>name</th><th>wpm<span class="s">accuracy</span></th><th class="rw">raw<span class="s">consistency</span></th><th class="dt">date</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
   <footer>
     各プレイヤーの自己ベスト（english・句読点なし・数字なし）を monkeytype の公開APIから毎日集計しています。<br>
     monkeytype 公式とは関係のないファンサイトです。本家は <a href="https://monkeytype.com" target="_blank" rel="noopener">monkeytype.com</a> へ。
@@ -116,15 +116,15 @@ footer a{text-decoration:underline}
   };
 
   let data = { players: [] }, mode = "60";
-  try { const m = localStorage.getItem("mode"); if (m === "15" || m === "60") mode = m; } catch {}
+  try { const m = localStorage.getItem("mode"); if (["15","30","60"].includes(m)) mode = m; } catch {}
 
   function rows(m) {
     const list = data.players.filter(p => p.pb && p.pb[m]).map(p => ({ ...p, ...p.pb[m] }));
     list.sort((a, b) => b.wpm - a.wpm || b.acc - a.acc);
     let r = 0, last = null;
     list.forEach((p, i) => { if (p.wpm !== last) { r = i + 1; last = p.wpm; } p.rank = r; });
-    document.getElementById("n" + m).textContent = list.length ? `${list.length} 人` : "";
-    document.getElementById("b" + m).innerHTML = list.length ? list.map(p => `<tr>
+    document.getElementById("cnt").textContent = list.length ? `${list.length} 人` : "";
+    document.getElementById("rows").innerHTML = list.length ? list.map(p => `<tr>
       <td class="rk">${p.rank === 1 ? '<svg class="crown" viewBox="0 0 24 24" aria-label="1位"><path fill="currentColor" d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 12H5L3 7z"/></svg>' : p.rank}</td>
       <td><a class="who" href="${prof(p.name)}" target="_blank" rel="noopener">${avatar(p)}<span>${esc(p.name)}</span></a></td>
       <td>${f2(p.wpm)}<span class="s">${f2(p.acc)}%</span></td>
@@ -134,9 +134,9 @@ footer a{text-decoration:underline}
   }
 
   function render() {
-    rows("15"); rows("60");
+    rows(mode);
+    document.getElementById("ttl").textContent = "Time " + mode;
     document.querySelectorAll(".tabs .btn").forEach(b => { const on = b.dataset.m === mode; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
-    document.querySelectorAll(".tbl").forEach(t => t.toggleAttribute("hidden-s", t.dataset.m !== mode));
   }
   document.querySelectorAll(".tabs .btn").forEach(b => b.addEventListener("click", () => {
     mode = b.dataset.m; try { localStorage.setItem("mode", mode); } catch {} render();

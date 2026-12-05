@@ -1,16 +1,18 @@
 // players.txt のアカウントの自己ベストを monkeytype 公開APIから取得し data.json に保存する
+// 環境変数 ONLY にユーザー名を入れると、その1人だけ取得して残りは前回の記録を使う
 import { readFile, writeFile } from "node:fs/promises";
 
 const API = "https://api.monkeytype.com/users/";
-const MODES = ["15", "60"];
+const MODES = ["15", "30", "60"];
 const WAIT_MS = 2500; // APIのレート制限(毎分30回程度)を超えないよう間隔をあける
+const ONLY = (process.env.ONLY || "").trim().toLowerCase();
 
 const names = [...new Set(
   (await readFile("players.txt", "utf8"))
     .split(/\r?\n/).map(s => s.trim()).filter(s => s && !s.startsWith("#"))
 )];
 
-let prev = {};
+const prev = {};
 try {
   const old = JSON.parse(await readFile("data.json", "utf8"));
   for (const p of old.players || []) prev[p.name.toLowerCase()] = p;
@@ -30,6 +32,8 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const players = [];
 
 for (const name of names) {
+  const old = prev[name.toLowerCase()];
+  if (ONLY && name.toLowerCase() !== ONLY && old) { players.push(old); continue; }
   try {
     const res = await fetch(API + encodeURIComponent(name) + "/profile", {
       headers: { "User-Agent": "jp-monkeytype-ranking (GitHub Actions)" }
@@ -38,11 +42,13 @@ for (const name of names) {
     const { data } = await res.json();
     const pb = {};
     for (const m of MODES) pb[m] = best(data?.personalBests?.time?.[m]);
-    players.push({ name: data?.name || name, pb, ok: true });
+    players.push({
+      name: data?.name || name, pb, ok: true,
+      discordId: data?.discordId || null, discordAvatar: data?.discordAvatar || null
+    });
     console.log("ok   ", name);
   } catch (e) {
     // 取得に失敗したら前回の記録を残す
-    const old = prev[name.toLowerCase()];
     players.push(old ? { ...old, ok: false } : { name, pb: {}, ok: false });
     console.log("fail ", name, e.message);
   }
