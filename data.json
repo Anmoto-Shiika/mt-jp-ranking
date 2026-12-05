@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:18:50.201Z",
+ "updatedAt": "2026-12-05T12:20:40.038Z",
  "players": [
   {
    "name": "yutatype",
@@ -819,6 +819,75 @@
    "ok": true,
    "discordId": "1067200832501723197",
    "discordAvatar": "14927dc360ab86e3a134a49d3d16ab79"
+  },
+  {
+   "name": "orih-",
+   "alias": "orih",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 145.57,
+      "acc": 96.37,
+      "raw": 154.37,
+      "consistency": 85.29,
+      "timestamp": 1710325327207
+     },
+     "30": {
+      "wpm": 131.58,
+      "acc": 99.1,
+      "raw": 131.58,
+      "consistency": 82.85,
+      "timestamp": 1710409166916
+     },
+     "60": {
+      "wpm": 122.98,
+      "acc": 98.1,
+      "raw": 122.98,
+      "consistency": 77.08,
+      "timestamp": 1710327406913
+     },
+     "120": {
+      "wpm": 114.49,
+      "acc": 96.99,
+      "raw": 114.49,
+      "consistency": 68.77,
+      "timestamp": 1710409994674
+     }
+    },
+    "words": {
+     "10": {
+      "wpm": 192.46,
+      "acc": 100,
+      "raw": 192.46,
+      "consistency": 55.68,
+      "timestamp": 1710417140574
+     },
+     "25": {
+      "wpm": 161.25,
+      "acc": 100,
+      "raw": 161.25,
+      "consistency": 72.93,
+      "timestamp": 1710411448000
+     },
+     "50": {
+      "wpm": 136.27,
+      "acc": 97.81,
+      "raw": 136.27,
+      "consistency": 78.72,
+      "timestamp": 1710413735765
+     },
+     "100": {
+      "wpm": 129.3,
+      "acc": 99.25,
+      "raw": 129.3,
+      "consistency": 76.44,
+      "timestamp": 1710412957607
+     }
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
   }
  ]
 }
