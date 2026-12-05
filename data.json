@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:32:35.659Z",
+ "updatedAt": "2026-12-05T12:34:15.147Z",
  "players": [
   {
    "name": "yutatype",
@@ -1260,6 +1260,57 @@
    "ok": true,
    "discordId": "176716772664279040",
    "discordAvatar": "169bcfd56bf05b074c3c889312b2e72f"
+  },
+  {
+   "name": "shin_nakamura",
+   "alias": "中村信",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 168.69,
+      "acc": 100,
+      "raw": 168.69,
+      "consistency": 89.15,
+      "timestamp": 1682775511445
+     },
+     "30": {
+      "wpm": 160.55,
+      "acc": 99.28,
+      "raw": 162.11,
+      "consistency": 65.39,
+      "timestamp": 1659089680134
+     },
+     "60": {
+      "wpm": 141.75,
+      "acc": 94.94,
+      "raw": 153.55,
+      "consistency": 83.1,
+      "timestamp": 1632814918414
+     },
+     "120": null
+    },
+    "words": {
+     "10": {
+      "wpm": 197.82,
+      "acc": 100,
+      "raw": 197.82,
+      "consistency": 75.34,
+      "timestamp": 1604485077131
+     },
+     "25": null,
+     "50": {
+      "wpm": 154.31,
+      "acc": 96.54,
+      "raw": 163.09,
+      "consistency": 75.68,
+      "timestamp": 1655551711826
+     },
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": "534685445674500106",
+   "discordAvatar": null
   }
  ]
 }
