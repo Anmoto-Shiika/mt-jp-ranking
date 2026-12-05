@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:26:44.237Z",
+ "updatedAt": "2026-12-05T12:32:35.659Z",
  "players": [
   {
    "name": "yutatype",
@@ -1191,6 +1191,75 @@
    "ok": true,
    "discordId": "1407001617768644669",
    "discordAvatar": "a325a29910c0ad52d46f9926c6ec71b9"
+  },
+  {
+   "name": "rokuro",
+   "alias": "東方新着マイリスト",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 159.94,
+      "acc": 100,
+      "raw": 159.94,
+      "consistency": 90.65,
+      "timestamp": 1712111993256
+     },
+     "30": {
+      "wpm": 145.19,
+      "acc": 97.87,
+      "raw": 150.39,
+      "consistency": 88.96,
+      "timestamp": 1716393477847
+     },
+     "60": {
+      "wpm": 140,
+      "acc": 98.6,
+      "raw": 142,
+      "consistency": 85.18,
+      "timestamp": 1710370818080
+     },
+     "120": {
+      "wpm": 129.9,
+      "acc": 98.93,
+      "raw": 129.9,
+      "consistency": 82.49,
+      "timestamp": 1712415754189
+     }
+    },
+    "words": {
+     "10": {
+      "wpm": 202.4,
+      "acc": 100,
+      "raw": 202.4,
+      "consistency": 90.2,
+      "timestamp": 1711041797651
+     },
+     "25": {
+      "wpm": 152.62,
+      "acc": 100,
+      "raw": 152.62,
+      "consistency": 89.84,
+      "timestamp": 1716930297561
+     },
+     "50": {
+      "wpm": 130.14,
+      "acc": 97.76,
+      "raw": 132.66,
+      "consistency": 81.37,
+      "timestamp": 1689088631490
+     },
+     "100": {
+      "wpm": 123.77,
+      "acc": 99.25,
+      "raw": 124.47,
+      "consistency": 84.47,
+      "timestamp": 1696736526090
+     }
+    }
+   },
+   "ok": true,
+   "discordId": "176716772664279040",
+   "discordAvatar": "169bcfd56bf05b074c3c889312b2e72f"
   }
  ]
 }
