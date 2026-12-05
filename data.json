@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:22:49.385Z",
+ "updatedAt": "2026-12-05T13:31:42.674Z",
  "players": [
   {
    "name": "yutatype",
@@ -1766,6 +1766,75 @@
    },
    "ok": true,
    "discordId": "237887316021084162",
+   "discordAvatar": null
+  },
+  {
+   "name": "Chronopolize",
+   "alias": "クロノ",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 163.09,
+      "acc": 100,
+      "raw": 163.09,
+      "consistency": 92.04,
+      "timestamp": 1790762703250
+     },
+     "30": {
+      "wpm": 145.55,
+      "acc": 98.94,
+      "raw": 150.35,
+      "consistency": 88.03,
+      "timestamp": 1657452954428
+     },
+     "60": {
+      "wpm": 148.2,
+      "acc": 98.68,
+      "raw": 151.39,
+      "consistency": 85.99,
+      "timestamp": 1611126811911
+     },
+     "120": {
+      "wpm": 124.8,
+      "acc": 96.8,
+      "raw": 128.3,
+      "consistency": 76.1,
+      "timestamp": 1657453338736
+     }
+    },
+    "words": {
+     "10": {
+      "wpm": 200,
+      "acc": 100,
+      "raw": 200,
+      "consistency": 94.9,
+      "timestamp": 1611647900655
+     },
+     "25": {
+      "wpm": 164.45,
+      "acc": 100,
+      "raw": 164.45,
+      "consistency": 70.89,
+      "timestamp": 1682821783985
+     },
+     "50": {
+      "wpm": 148.52,
+      "acc": 96.03,
+      "raw": 157.69,
+      "consistency": 82.4,
+      "timestamp": 1611648459961
+     },
+     "100": {
+      "wpm": 130.04,
+      "acc": 95.93,
+      "raw": 138.49,
+      "consistency": 78.05,
+      "timestamp": 1611648657416
+     }
+    }
+   },
+   "ok": true,
+   "discordId": "87345304428376064",
    "discordAvatar": null
   }
  ]
