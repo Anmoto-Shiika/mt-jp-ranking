@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:10:30.355Z",
+ "updatedAt": "2026-12-05T13:15:44.587Z",
  "players": [
   {
    "name": "yutatype",
@@ -1615,6 +1615,51 @@
     },
     "words": {
      "10": null,
+     "25": null,
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "Concon_typing",
+   "alias": "Concon",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 177.56,
+      "acc": 100,
+      "raw": 177.56,
+      "consistency": 89.47,
+      "timestamp": 1748328045837
+     },
+     "30": {
+      "wpm": 164.4,
+      "acc": 100,
+      "raw": 164.4,
+      "consistency": 90.93,
+      "timestamp": 1745047927296
+     },
+     "60": {
+      "wpm": 148.6,
+      "acc": 98.17,
+      "raw": 152.6,
+      "consistency": 84.18,
+      "timestamp": 1682858550052
+     },
+     "120": null
+    },
+    "words": {
+     "10": {
+      "wpm": 212.55,
+      "acc": 100,
+      "raw": 212.55,
+      "consistency": 92.77,
+      "timestamp": 1683013900041
+     },
      "25": null,
      "50": null,
      "100": null
