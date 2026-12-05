@@ -32,3 +32,4 @@ Healer.O Healer.O
 tube222 つべ
 seina_seri seina
 miyagawa Tatsuhiko Miyagawa
+ohayou おはよう
