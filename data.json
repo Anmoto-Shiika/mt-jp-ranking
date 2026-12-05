@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:11:39.407Z",
+ "updatedAt": "2026-12-05T12:18:50.201Z",
  "players": [
   {
    "name": "yutatype",
@@ -372,7 +372,7 @@
   },
   {
    "name": "TK_Lab_",
-   "alias": "",
+   "alias": "TK Lab.",
    "pb": {
     "time": {
      "15": {
@@ -510,7 +510,7 @@
   },
   {
    "name": "dqmaniac",
-   "alias": "",
+   "alias": "dqmaniac",
    "pb": {
     "time": {
      "15": {
@@ -768,6 +768,57 @@
    "ok": true,
    "discordId": null,
    "discordAvatar": null
+  },
+  {
+   "name": "NarotsuNurobusi",
+   "alias": "捨怒背姫",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 125.52,
+      "acc": 98.75,
+      "raw": 125.52,
+      "consistency": 78.71,
+      "timestamp": 1676080175494
+     },
+     "30": {
+      "wpm": 120.74,
+      "acc": 97.16,
+      "raw": 124.34,
+      "consistency": 78.74,
+      "timestamp": 1697721158889
+     },
+     "60": {
+      "wpm": 112.78,
+      "acc": 97.41,
+      "raw": 112.78,
+      "consistency": 76.97,
+      "timestamp": 1676129274176
+     },
+     "120": {
+      "wpm": 101.9,
+      "acc": 96.44,
+      "raw": 103.3,
+      "consistency": 73.55,
+      "timestamp": 1676131530024
+     }
+    },
+    "words": {
+     "10": {
+      "wpm": 121.78,
+      "acc": 100,
+      "raw": 121.78,
+      "consistency": 79.59,
+      "timestamp": 1657355344407
+     },
+     "25": null,
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": "1067200832501723197",
+   "discordAvatar": "14927dc360ab86e3a134a49d3d16ab79"
   }
  ]
 }
