@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:19:09.604Z",
+ "updatedAt": "2026-12-05T13:22:49.385Z",
  "players": [
   {
    "name": "yutatype",
@@ -1733,6 +1733,39 @@
    },
    "ok": true,
    "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "keyfox",
+   "alias": "Keyfox",
+   "pb": {
+    "time": {
+     "15": null,
+     "30": {
+      "wpm": 141.95,
+      "acc": 96.53,
+      "raw": 149.15,
+      "consistency": 83.25,
+      "timestamp": 1644923462642
+     },
+     "60": {
+      "wpm": 121.78,
+      "acc": 96.57,
+      "raw": 126.38,
+      "consistency": 77.34,
+      "timestamp": 1646233940042
+     },
+     "120": null
+    },
+    "words": {
+     "10": null,
+     "25": null,
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": "237887316021084162",
    "discordAvatar": null
   }
  ]
