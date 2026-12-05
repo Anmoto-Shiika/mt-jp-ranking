@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T11:49:38.290Z",
+ "updatedAt": "2026-12-05T11:50:51.150Z",
  "players": [
   {
    "name": "yutatype",
@@ -285,6 +285,35 @@
      "raw": 143.58,
      "consistency": 87.51,
      "timestamp": 1680520007236
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "Teru",
+   "pb": {
+    "15": {
+     "wpm": 207.06,
+     "acc": 99.62,
+     "raw": 208.66,
+     "consistency": 89.14,
+     "timestamp": 1682686311138
+    },
+    "30": {
+     "wpm": 199.6,
+     "acc": 100,
+     "raw": 199.6,
+     "consistency": 89.65,
+     "timestamp": 1682686921052
+    },
+    "60": {
+     "wpm": 188.4,
+     "acc": 98.13,
+     "raw": 192.4,
+     "consistency": 86.22,
+     "timestamp": 1644653408187
     }
    },
    "ok": true,
