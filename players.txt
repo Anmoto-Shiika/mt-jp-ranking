@@ -3,3 +3,7 @@
 # 例（実在のアカウント名に書き換えてください）:
 # yamada_taro
 # typing_suzuki
+yutatype
+iwant1000kpminjp
+kameo
+unused_HAL
