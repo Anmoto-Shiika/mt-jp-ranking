@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:20:40.038Z",
+ "updatedAt": "2026-12-05T12:22:33.154Z",
  "players": [
   {
    "name": "yutatype",
@@ -888,6 +888,96 @@
    "ok": true,
    "discordId": null,
    "discordAvatar": null
+  },
+  {
+   "name": "welame",
+   "alias": "うぇるあめ",
+   "pb": {
+    "time": {
+     "15": null,
+     "30": null,
+     "60": null,
+     "120": null
+    },
+    "words": {
+     "10": null,
+     "25": null,
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "taro_kanimiso",
+   "alias": "かにみそ太郎",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 120.74,
+      "acc": 100,
+      "raw": 120.74,
+      "consistency": 85.73,
+      "timestamp": 1764587045518
+     },
+     "30": {
+      "wpm": 101.57,
+      "acc": 99.61,
+      "raw": 101.57,
+      "consistency": 81.84,
+      "timestamp": 1751638152072
+     },
+     "60": {
+      "wpm": 105.19,
+      "acc": 98.87,
+      "raw": 105.19,
+      "consistency": 78.14,
+      "timestamp": 1751638504368
+     },
+     "120": {
+      "wpm": 93.4,
+      "acc": 97.03,
+      "raw": 94,
+      "consistency": 72.83,
+      "timestamp": 1760372953767
+     }
+    },
+    "words": {
+     "10": {
+      "wpm": 131.22,
+      "acc": 100,
+      "raw": 131.22,
+      "consistency": 89.64,
+      "timestamp": 1751610765107
+     },
+     "25": {
+      "wpm": 115.28,
+      "acc": 97.76,
+      "raw": 119.78,
+      "consistency": 78.12,
+      "timestamp": 1763690215148
+     },
+     "50": {
+      "wpm": 104.55,
+      "acc": 98.15,
+      "raw": 104.55,
+      "consistency": 76.82,
+      "timestamp": 1763690047283
+     },
+     "100": {
+      "wpm": 87.1,
+      "acc": 95.34,
+      "raw": 87.59,
+      "consistency": 72.37,
+      "timestamp": 1751632180107
+     }
+    }
+   },
+   "ok": true,
+   "discordId": "748065562864648204",
+   "discordAvatar": "b262fd1459ebb4a7c39cebf352022ccb"
   }
  ]
 }
