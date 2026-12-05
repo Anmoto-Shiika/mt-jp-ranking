@@ -6,7 +6,7 @@
 yutatype ゆたゆた
 iwant1000kpminjp how186wpm / c2d2
 kameo あんもと
-unused_HAL
+unused_HAL unused_HAL
 dvoraker 司
 RRRaiu Raiu
 Jaku_1023 Jaku
