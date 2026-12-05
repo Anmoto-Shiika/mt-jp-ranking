@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T11:28:26.228Z",
+ "updatedAt": "2026-12-05T11:36:59.049Z",
  "players": [
   {
    "name": "yutatype",
@@ -11,6 +11,13 @@
      "consistency": 88.29,
      "timestamp": 1795422557186
     },
+    "30": {
+     "wpm": 188.34,
+     "acc": 97.58,
+     "raw": 197.93,
+     "consistency": 84.5,
+     "timestamp": 1782127481311
+    },
     "60": {
      "wpm": 183.77,
      "acc": 96.09,
@@ -19,7 +26,9 @@
      "timestamp": 1794704426190
     }
    },
-   "ok": true
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
   },
   {
    "name": "iwant1000kpminjp",
@@ -31,6 +40,13 @@
      "consistency": 90.02,
      "timestamp": 1795071590291
     },
+    "30": {
+     "wpm": 179.54,
+     "acc": 97.23,
+     "raw": 187.54,
+     "consistency": 87.12,
+     "timestamp": 1791796774668
+    },
     "60": {
      "wpm": 167.94,
      "acc": 91.56,
@@ -39,7 +55,9 @@
      "timestamp": 1796380657346
     }
    },
-   "ok": true
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
   },
   {
    "name": "kameo",
@@ -51,6 +69,13 @@
      "consistency": 91.2,
      "timestamp": 1796466512512
     },
+    "30": {
+     "wpm": 187.14,
+     "acc": 98.96,
+     "raw": 191.54,
+     "consistency": 88.17,
+     "timestamp": 1644647002885
+    },
     "60": {
      "wpm": 176.17,
      "acc": 98.55,
@@ -59,7 +84,9 @@
      "timestamp": 1644093438766
     }
    },
-   "ok": true
+   "ok": true,
+   "discordId": "511210901488009236",
+   "discordAvatar": null
   },
   {
    "name": "unused_HAL",
@@ -71,6 +98,13 @@
      "consistency": 89.66,
      "timestamp": 1796466979681
     },
+    "30": {
+     "wpm": 157.15,
+     "acc": 96.15,
+     "raw": 165.94,
+     "consistency": 83.37,
+     "timestamp": 1792749061696
+    },
     "60": {
      "wpm": 138.6,
      "acc": 93.6,
@@ -79,7 +113,9 @@
      "timestamp": 1796467672237
     }
    },
-   "ok": true
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
   }
  ]
 }
