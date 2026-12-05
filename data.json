@@ -1,1 +1,85 @@
-{"updatedAt": null, "players": []}
+{
+ "updatedAt": "2026-12-05T11:28:26.228Z",
+ "players": [
+  {
+   "name": "yutatype",
+   "pb": {
+    "15": {
+     "wpm": 217.31,
+     "acc": 98.55,
+     "raw": 220.51,
+     "consistency": 88.29,
+     "timestamp": 1795422557186
+    },
+    "60": {
+     "wpm": 183.77,
+     "acc": 96.09,
+     "raw": 194.37,
+     "consistency": 85.1,
+     "timestamp": 1794704426190
+    }
+   },
+   "ok": true
+  },
+  {
+   "name": "iwant1000kpminjp",
+   "pb": {
+    "15": {
+     "wpm": 207.86,
+     "acc": 99.25,
+     "raw": 214.26,
+     "consistency": 90.02,
+     "timestamp": 1795071590291
+    },
+    "60": {
+     "wpm": 167.94,
+     "acc": 91.56,
+     "raw": 194.14,
+     "consistency": 82.8,
+     "timestamp": 1796380657346
+    }
+   },
+   "ok": true
+  },
+  {
+   "name": "kameo",
+   "pb": {
+    "15": {
+     "wpm": 197.47,
+     "acc": 96.96,
+     "raw": 210.26,
+     "consistency": 91.2,
+     "timestamp": 1796466512512
+    },
+    "60": {
+     "wpm": 176.17,
+     "acc": 98.55,
+     "raw": 179.37,
+     "consistency": 88.85,
+     "timestamp": 1644093438766
+    }
+   },
+   "ok": true
+  },
+  {
+   "name": "unused_HAL",
+   "pb": {
+    "15": {
+     "wpm": 178.96,
+     "acc": 96.17,
+     "raw": 187.75,
+     "consistency": 89.66,
+     "timestamp": 1796466979681
+    },
+    "60": {
+     "wpm": 138.6,
+     "acc": 93.6,
+     "raw": 155.4,
+     "consistency": 77.89,
+     "timestamp": 1796467672237
+    }
+   },
+   "ok": true
+  }
+ ]
+}
