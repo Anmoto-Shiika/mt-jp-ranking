@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:44:16.020Z",
+ "updatedAt": "2026-12-05T13:46:27.558Z",
  "players": [
   {
    "name": "yutatype",
@@ -150,7 +150,7 @@
   },
   {
    "name": "unused_HAL",
-   "alias": "",
+   "alias": "unused_HAL",
    "pb": {
     "time": {
      "15": {
