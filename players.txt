@@ -7,3 +7,4 @@ yutatype
 iwant1000kpminjp
 kameo
 unused_HAL
+dvoraker
