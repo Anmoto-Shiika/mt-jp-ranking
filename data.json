@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T11:48:13.229Z",
+ "updatedAt": "2026-12-05T11:49:38.290Z",
  "players": [
   {
    "name": "yutatype",
@@ -260,6 +260,35 @@
    },
    "ok": true,
    "discordId": "848305609946431509",
+   "discordAvatar": null
+  },
+  {
+   "name": "dqmaniac",
+   "pb": {
+    "15": {
+     "wpm": 167.11,
+     "acc": 100,
+     "raw": 167.11,
+     "consistency": 90.96,
+     "timestamp": 1682850635150
+    },
+    "30": {
+     "wpm": 162,
+     "acc": 100,
+     "raw": 162,
+     "consistency": 85.72,
+     "timestamp": 1659853382139
+    },
+    "60": {
+     "wpm": 143.58,
+     "acc": 100,
+     "raw": 143.58,
+     "consistency": 87.51,
+     "timestamp": 1680520007236
+    }
+   },
+   "ok": true,
+   "discordId": null,
    "discordAvatar": null
   }
  ]
