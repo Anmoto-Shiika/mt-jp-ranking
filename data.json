@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T11:45:09.374Z",
+ "updatedAt": "2026-12-05T11:48:13.229Z",
  "players": [
   {
    "name": "yutatype",
@@ -231,6 +231,35 @@
    },
    "ok": true,
    "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "tekihei2317",
+   "pb": {
+    "15": {
+     "wpm": 179.31,
+     "acc": 98.25,
+     "raw": 183.31,
+     "consistency": 93.46,
+     "timestamp": 1775462866327
+    },
+    "30": {
+     "wpm": 165.2,
+     "acc": 97.89,
+     "raw": 170.8,
+     "consistency": 89.95,
+     "timestamp": 1780484072605
+    },
+    "60": {
+     "wpm": 156.83,
+     "acc": 98.51,
+     "raw": 160.83,
+     "consistency": 84.23,
+     "timestamp": 1780486632683
+    }
+   },
+   "ok": true,
+   "discordId": "848305609946431509",
    "discordAvatar": null
   }
  ]
