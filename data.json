@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:22:33.154Z",
+ "updatedAt": "2026-12-05T12:24:36.256Z",
  "players": [
   {
    "name": "yutatype",
@@ -978,6 +978,144 @@
    "ok": true,
    "discordId": "748065562864648204",
    "discordAvatar": "b262fd1459ebb4a7c39cebf352022ccb"
+  },
+  {
+   "name": "canata",
+   "alias": "三食小籠包",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 196.79,
+      "acc": 100,
+      "raw": 196.79,
+      "consistency": 88.91,
+      "timestamp": 1709996281256
+     },
+     "30": {
+      "wpm": 173.2,
+      "acc": 100,
+      "raw": 173.2,
+      "consistency": 89.77,
+      "timestamp": 1679651829556
+     },
+     "60": {
+      "wpm": 169.79,
+      "acc": 97.08,
+      "raw": 176.79,
+      "consistency": 86.36,
+      "timestamp": 1754202203955
+     },
+     "120": {
+      "wpm": 141.7,
+      "acc": 95.3,
+      "raw": 150.9,
+      "consistency": 76.44,
+      "timestamp": 1702052727679
+     }
+    },
+    "words": {
+     "10": {
+      "wpm": 237.21,
+      "acc": 100,
+      "raw": 237.21,
+      "consistency": 92,
+      "timestamp": 1687938879855
+     },
+     "25": {
+      "wpm": 184.14,
+      "acc": 98.4,
+      "raw": 195.06,
+      "consistency": 88.35,
+      "timestamp": 1687944948950
+     },
+     "50": {
+      "wpm": 168.17,
+      "acc": 96.67,
+      "raw": 182.36,
+      "consistency": 92.28,
+      "timestamp": 1692876562390
+     },
+     "100": {
+      "wpm": 146.2,
+      "acc": 92.29,
+      "raw": 165.96,
+      "consistency": 81.04,
+      "timestamp": 1682130111039
+     }
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "yonezuosi",
+   "alias": "yonezuosi",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 185.58,
+      "acc": 97.96,
+      "raw": 195.98,
+      "consistency": 86.84,
+      "timestamp": 1748433747846
+     },
+     "30": {
+      "wpm": 176.8,
+      "acc": 99.77,
+      "raw": 176.8,
+      "consistency": 85.68,
+      "timestamp": 1741443230340
+     },
+     "60": {
+      "wpm": 157.35,
+      "acc": 96.29,
+      "raw": 166.94,
+      "consistency": 87.79,
+      "timestamp": 1747473458407
+     },
+     "120": {
+      "wpm": 137.48,
+      "acc": 97.62,
+      "raw": 141.28,
+      "consistency": 77.57,
+      "timestamp": 1746259158100
+     }
+    },
+    "words": {
+     "10": {
+      "wpm": 214.88,
+      "acc": 100,
+      "raw": 214.88,
+      "consistency": 90.86,
+      "timestamp": 1747732779050
+     },
+     "25": {
+      "wpm": 164.91,
+      "acc": 97.58,
+      "raw": 182.58,
+      "consistency": 66,
+      "timestamp": 1746259197258
+     },
+     "50": {
+      "wpm": 145.61,
+      "acc": 97.13,
+      "raw": 145.61,
+      "consistency": 73.12,
+      "timestamp": 1746259250323
+     },
+     "100": {
+      "wpm": 121.24,
+      "acc": 94.35,
+      "raw": 130.02,
+      "consistency": 69.55,
+      "timestamp": 1732351854335
+     }
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
   }
  ]
 }
