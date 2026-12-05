@@ -42,7 +42,9 @@ button,input{font:inherit}
 .head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:6px 0 14px}
 h1{font-size:clamp(22px,3vw,30px);font-weight:400;margin:0;line-height:1.1}
 .upd{color:var(--sub);font-size:12px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.tabs.sub{margin-bottom:18px}
+.tabs.sub .btn{min-height:36px;padding:0 14px;font-size:14px}
 .tbl{max-width:900px;padding-bottom:28px}
 .title{display:flex;justify-content:space-between;align-items:baseline;color:var(--sub);font-size:20px;margin:0 0 6px;padding:0 4px}
 .title b{color:var(--text);font-weight:400}
@@ -72,17 +74,17 @@ footer a{text-decoration:underline}
     <h1>歴代ランキング <span style="color:var(--sub)">english</span></h1>
     <span class="upd" id="upd">読み込み中…</span>
   </div>
-  <div class="tabs" role="tablist">
-    <button class="btn" data-m="15" role="tab">time 15</button>
-    <button class="btn" data-m="30" role="tab">time 30</button>
-    <button class="btn" data-m="60" role="tab">time 60</button>
+  <div class="tabs" role="tablist" id="modes">
+    <button class="btn" data-mode="time" role="tab">time</button>
+    <button class="btn" data-mode="words" role="tab">words</button>
   </div>
+  <div class="tabs sub" id="subs"></div>
   <section class="tbl">
     <div class="title"><b id="ttl">Time 60</b><span id="cnt"></span></div>
     <div class="sc"><table><thead><tr><th>#</th><th>name</th><th>wpm<span class="s">accuracy</span></th><th class="rw">raw<span class="s">consistency</span></th><th class="dt">date</th></tr></thead><tbody id="rows"></tbody></table></div>
   </section>
   <footer>
-    各プレイヤーの自己ベスト（english・句読点なし・数字なし）を monkeytype の公開APIから毎日集計しています。<br>
+    各プレイヤーの自己ベスト（english・句読点なし・数字なし／time と words の各種目）を monkeytype の公開APIから毎日集計しています。<br>
     monkeytype 公式とは関係のないファンサイトです。本家は <a href="https://monkeytype.com" target="_blank" rel="noopener">monkeytype.com</a> へ。
     <span id="repolink"></span>
   </footer>
@@ -115,11 +117,18 @@ footer a{text-decoration:underline}
     return `<span class="av">${ini}</span>`;
   };
 
-  let data = { players: [] }, mode = "60";
-  try { const m = localStorage.getItem("mode"); if (["15","30","60"].includes(m)) mode = m; } catch {}
+  const OPTS = { time: ["15", "30", "60", "120"], words: ["10", "25", "50", "100"] };
+  let data = { players: [] }, mode = "time", len = "60";
+  try {
+    const v = JSON.parse(localStorage.getItem("sel") || "null");
+    if (v && OPTS[v.mode] && OPTS[v.mode].includes(v.len)) { mode = v.mode; len = v.len; }
+  } catch {}
+  const save = () => { try { localStorage.setItem("sel", JSON.stringify({ mode, len })); } catch {} };
+  // 旧形式(pb["15"] など time だけ)のデータにも対応
+  const pbOf = (p, md, l) => (p.pb && p.pb[md] && typeof p.pb[md] === "object" && !("wpm" in p.pb[md])) ? p.pb[md][l] : (md === "time" ? p.pb && p.pb[l] : null);
 
-  function rows(m) {
-    const list = data.players.filter(p => p.pb && p.pb[m]).map(p => ({ ...p, ...p.pb[m] }));
+  function rows() {
+    const list = data.players.map(p => ({ p, r: pbOf(p, mode, len) })).filter(x => x.r).map(x => ({ ...x.p, ...x.r }));
     list.sort((a, b) => b.wpm - a.wpm || b.acc - a.acc);
     let r = 0, last = null;
     list.forEach((p, i) => { if (p.wpm !== last) { r = i + 1; last = p.wpm; } p.rank = r; });
@@ -134,13 +143,19 @@ footer a{text-decoration:underline}
   }
 
   function render() {
-    rows(mode);
-    document.getElementById("ttl").textContent = "Time " + mode;
-    document.querySelectorAll(".tabs .btn").forEach(b => { const on = b.dataset.m === mode; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+    document.querySelectorAll("#modes .btn").forEach(b => { const on = b.dataset.mode === mode; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+    document.getElementById("subs").innerHTML = OPTS[mode].map(l => `<button class="btn${l === len ? " on" : ""}" data-len="${l}" role="tab" aria-selected="${l === len}">${l}</button>`).join("");
+    document.getElementById("ttl").textContent = (mode === "time" ? "Time " : "Words ") + len;
+    rows();
   }
-  document.querySelectorAll(".tabs .btn").forEach(b => b.addEventListener("click", () => {
-    mode = b.dataset.m; try { localStorage.setItem("mode", mode); } catch {} render();
-  }));
+  document.getElementById("modes").addEventListener("click", e => {
+    const b = e.target.closest("[data-mode]"); if (!b || b.dataset.mode === mode) return;
+    mode = b.dataset.mode; len = mode === "time" ? "60" : "25"; save(); render();
+  });
+  document.getElementById("subs").addEventListener("click", e => {
+    const b = e.target.closest("[data-len]"); if (!b) return;
+    len = b.dataset.len; save(); render();
+  });
 
   fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
     data = d;

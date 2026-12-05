@@ -3,7 +3,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const API = "https://api.monkeytype.com/users/";
-const MODES = ["15", "30", "60"];
+const MODES = { time: ["15", "30", "60", "120"], words: ["10", "25", "50", "100"] };
 const WAIT_MS = 2500; // APIのレート制限(毎分30回程度)を超えないよう間隔をあける
 const ONLY = (process.env.ONLY || "").trim().toLowerCase();
 
@@ -41,7 +41,10 @@ for (const name of names) {
     if (!res.ok) throw new Error("HTTP " + res.status);
     const { data } = await res.json();
     const pb = {};
-    for (const m of MODES) pb[m] = best(data?.personalBests?.time?.[m]);
+    for (const [mode, list] of Object.entries(MODES)) {
+      pb[mode] = {};
+      for (const m of list) pb[mode][m] = best(data?.personalBests?.[mode]?.[m]);
+    }
     players.push({
       name: data?.name || name, pb, ok: true,
       discordId: data?.discordId || null, discordAvatar: data?.discordAvatar || null
