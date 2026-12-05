@@ -3,15 +3,17 @@
 # 例（実在のアカウント名に書き換えてください）:
 # yamada_taro
 # typing_suzuki
-yutatype
-iwant1000kpminjp
-kameo
+yutatype ゆたゆた
+iwant1000kpminjp how186wpm(c2d2)
+kameo あんもと
 unused_HAL
-dvoraker
-RRRaiu
-Jaku_1023
+dvoraker 司
+RRRaiu Raiu
+Jaku_1023 Jaku
 TK_Lab_
-tekihei2317
+tekihei2317 鉄馬
 dqmaniac
-Teru
-orekami
+Teru テル
+orekami 俺は神様なのであーる
+KAGEROUtyping KAGEROU
+medetai paraphrohn
