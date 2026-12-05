@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:34:15.147Z",
+ "updatedAt": "2026-12-05T12:42:41.920Z",
  "players": [
   {
    "name": "yutatype",
@@ -1310,6 +1310,39 @@
    },
    "ok": true,
    "discordId": "534685445674500106",
+   "discordAvatar": null
+  },
+  {
+   "name": "293n",
+   "alias": "フクサン",
+   "pb": {
+    "time": {
+     "15": null,
+     "30": null,
+     "60": {
+      "wpm": 31.8,
+      "acc": 87.1,
+      "raw": 32.6,
+      "consistency": 58.93,
+      "timestamp": 1719484608114
+     },
+     "120": null
+    },
+    "words": {
+     "10": null,
+     "25": {
+      "wpm": 28.81,
+      "acc": 84.52,
+      "raw": 28.81,
+      "consistency": 54.56,
+      "timestamp": 1726500129766
+     },
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": null,
    "discordAvatar": null
   }
  ]
