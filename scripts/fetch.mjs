@@ -7,10 +7,17 @@ const MODES = { time: ["15", "30", "60", "120"], words: ["10", "25", "50", "100"
 const WAIT_MS = 2500; // APIのレート制限(毎分30回程度)を超えないよう間隔をあける
 const ONLY = (process.env.ONLY || "").trim().toLowerCase();
 
-const names = [...new Set(
-  (await readFile("players.txt", "utf8"))
-    .split(/\r?\n/).map(s => s.trim()).filter(s => s && !s.startsWith("#"))
-)];
+// 1行に「ユーザー名」または「ユーザー名 表示名」（間は半角か全角スペース）
+const entries = [];
+const seen = new Set();
+for (const line of (await readFile("players.txt", "utf8")).split(/\r?\n/)) {
+  const t = line.trim();
+  if (!t || t.startsWith("#")) continue;
+  const [name, ...rest] = t.split(/\s+/);
+  if (seen.has(name.toLowerCase())) continue;
+  seen.add(name.toLowerCase());
+  entries.push({ name, alias: rest.join(" ").replace(/^[(（]|[)）]$/g, "").trim() });
+}
 
 const prev = {};
 try {
@@ -31,9 +38,9 @@ function best(list) {
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const players = [];
 
-for (const name of names) {
+for (const { name, alias } of entries) {
   const old = prev[name.toLowerCase()];
-  if (ONLY && name.toLowerCase() !== ONLY && old) { players.push(old); continue; }
+  if (ONLY && name.toLowerCase() !== ONLY && old) { players.push({ ...old, alias }); continue; }
   try {
     const res = await fetch(API + encodeURIComponent(name) + "/profile", {
       headers: { "User-Agent": "jp-monkeytype-ranking (GitHub Actions)" }
@@ -46,13 +53,13 @@ for (const name of names) {
       for (const m of list) pb[mode][m] = best(data?.personalBests?.[mode]?.[m]);
     }
     players.push({
-      name: data?.name || name, pb, ok: true,
+      name: data?.name || name, alias, pb, ok: true,
       discordId: data?.discordId || null, discordAvatar: data?.discordAvatar || null
     });
     console.log("ok   ", name);
   } catch (e) {
     // 取得に失敗したら前回の記録を残す
-    players.push(old ? { ...old, ok: false } : { name, pb: {}, ok: false });
+    players.push(old ? { ...old, alias, ok: false } : { name, alias, pb: {}, ok: false });
     console.log("fail ", name, e.message);
   }
   await sleep(WAIT_MS);
