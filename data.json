@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:46:27.558Z",
+ "updatedAt": "2026-12-05T15:30:32.840Z",
  "players": [
   {
    "name": "yutatype",
@@ -1835,6 +1835,33 @@
    },
    "ok": true,
    "discordId": "87345304428376064",
+   "discordAvatar": null
+  },
+  {
+   "name": "rinki_s",
+   "alias": "空見りんき",
+   "pb": {
+    "time": {
+     "15": null,
+     "30": {
+      "wpm": 104.33,
+      "acc": 97.75,
+      "raw": 104.33,
+      "consistency": 79.41,
+      "timestamp": 1796478124760
+     },
+     "60": null,
+     "120": null
+    },
+    "words": {
+     "10": null,
+     "25": null,
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": null,
    "discordAvatar": null
   }
  ]
