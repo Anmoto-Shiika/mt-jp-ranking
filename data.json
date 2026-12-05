@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:52:51.777Z",
+ "updatedAt": "2026-12-05T12:57:55.324Z",
  "players": [
   {
    "name": "yutatype",
@@ -1446,6 +1446,39 @@
    "ok": true,
    "discordId": null,
    "discordAvatar": null
+  },
+  {
+   "name": "seina_seri",
+   "alias": "seina",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 154.4,
+      "acc": 100,
+      "raw": 154.4,
+      "consistency": 80.57,
+      "timestamp": 1683459089078
+     },
+     "30": {
+      "wpm": 133.56,
+      "acc": 98.82,
+      "raw": 133.56,
+      "consistency": 71.48,
+      "timestamp": 1683252405929
+     },
+     "60": null,
+     "120": null
+    },
+    "words": {
+     "10": null,
+     "25": null,
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": "982995805935906887",
+   "discordAvatar": "a2643156ba31f3f527dfc358361375e3"
   }
  ]
 }
