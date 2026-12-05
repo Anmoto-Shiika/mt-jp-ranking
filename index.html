@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>monkeytype 日本人ランキング</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE 競技の記録掲示板、静かで誇らしい
+   IDEA  道場の番付表 × タイピングの計器
+   PICTURE 上位3名の表彰台、WPMを大きく
+   COLOUR 墨色の地、金・銀・銅、朱の差し色
+   TYPE  Noto Sans JP 900 見出し / 数字は JetBrains Mono */
+:root{color-scheme:light dark;--bg:light-dark(#f3f1ec,#1d1e20);--panel:light-dark(#fff,#26282b);--ink:light-dark(#1b1b1d,#e9e6df);--sub:light-dark(#6b6862,#8f8c86);--line:light-dark(#dcd8cf,#36383c);--acc:#e2b714;--red:#c8371e;--gold:#e2b714;--silver:#a9b0b8;--bronze:#c07a45}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
+.num{font-family:"JetBrains Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:clamp(28px,5vw,56px) 0 12px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;font-weight:900;margin:0 0 8px;text-wrap:balance;word-break:keep-all}
+h1 span{display:inline-block;width:.42em;height:.9em;background:var(--acc);vertical-align:-.08em;margin-left:.12em;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--sub);margin:0;max-width:62ch}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:24px 0 8px}
+.tabs{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px}
+.tabs button{font:700 15px "Noto Sans JP",sans-serif;color:var(--sub);background:none;border:0;border-radius:999px;min-height:40px;padding:0 20px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--acc);color:#1b1b1d}
+.tabs button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.upd{color:var(--sub);font-size:13px}
+input[type=search]{font:16px "Noto Sans JP",sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px;width:min(260px,100%)}
+</style>
+<header class="wrap">
+  <h1>monkeytype 日本人ランキング<span aria-hidden="true"></span></h1>
+  <p class="lead">日本人プレイヤーの歴代自己ベスト（English・句読点なし・数字なし）。公式リーダーボードと同じ条件の記録を毎日自動で集計しています。</p>
+  <div class="bar">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="t15" aria-selected="false" data-m="15">15秒</button>
+      <button role="tab" id="t60" aria-selected="true" data-m="60">60秒</button>
+    </div>
+    <input type="search" id="q" placeholder="名前で検索" aria-label="名前で検索">
+  </div>
+  <div class="upd" id="upd">読み込み中…</div>
+</header>
+
+<style>
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,20px);align-items:end;margin:28px 0 8px;min-height:300px}
+.step{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.step .who{font-weight:700;font-size:clamp(14px,2.2vw,18px);overflow-wrap:anywhere;color:inherit;text-decoration:none}
+.step .who:hover{text-decoration:underline}
+.step .wpm{font-size:clamp(28px,6vw,52px);font-weight:700;line-height:1}
+.step .wpm small{font-size:.32em;color:var(--sub);margin-left:4px}
+.step .acc{font-size:13px;color:var(--sub)}
+.block{width:100%;border-radius:12px 12px 0 0;display:flex;justify-content:center;padding-top:14px;font:900 clamp(26px,5vw,44px) "JetBrains Mono",monospace;color:#1b1b1d;box-shadow:inset 0 3px 0 rgba(255,255,255,.45),inset 0 -14px 0 rgba(0,0,0,.08)}
+.p1 .block{height:150px;background:var(--gold)}
+.p2 .block{height:110px;background:var(--silver)}
+.p3 .block{height:80px;background:var(--bronze)}
+.empty{padding:48px 20px;text-align:center;color:var(--sub);background:var(--panel);border:1px dashed var(--line);border-radius:14px}
+</style>
+<section class="wrap" aria-label="上位3名">
+  <div class="podium" id="podium"></div>
+</section>
+
+<style>
+.board{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:16px 0 40px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:right}
+th{font-size:13px;font-weight:700;color:var(--sub);white-space:nowrap}
+th:nth-child(2),td:nth-child(2){text-align:left}
+tr:last-child td{border-bottom:0}
+td.rk{font-weight:700;width:3.5em}
+td.nm a{color:inherit;font-weight:700;text-decoration:none}
+td.nm a:hover{text-decoration:underline;text-decoration-color:var(--acc)}
+td.w{font-weight:700;font-size:18px}
+.scroll{overflow-x:auto}
+@media(max-width:600px){th,td{padding:10px 8px}.hide-s{display:none}td.w{font-size:16px}}
+footer{color:var(--sub);font-size:13px;padding-bottom:40px}
+footer a{color:inherit}
+</style>
+<section class="wrap" aria-label="全順位">
+  <div class="board scroll">
+    <table>
+      <thead><tr><th>順位</th><th>プレイヤー</th><th>WPM</th><th>正確率</th><th class="hide-s">raw</th><th class="hide-s">安定性</th><th class="hide-s">達成日</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <footer>データ: monkeytype 公開API（各プレイヤーの自己ベスト）。掲載希望・修正は players.txt に追記してください。非公式のファンサイトです。</footer>
+</section>
+
+<script>
+{
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const f2 = n => Number(n).toFixed(2);
+  const day = ts => { if (!ts) return ""; const d = new Date(ts); return `${d.getFullYear()}/${String(d.getMonth()+1).padStart(2,"0")}/${String(d.getDate()).padStart(2,"0")}`; };
+  const prof = n => "https://monkeytype.com/profile/" + encodeURIComponent(n);
+  let data = { players: [] }, mode = "60", q = "";
+  try { const m = localStorage.getItem("mode"); if (m === "15" || m === "60") mode = m; } catch {}
+
+  function ranked() {
+    const list = data.players.filter(p => p.pb && p.pb[mode]).map(p => ({ name: p.name, ...p.pb[mode] }));
+    list.sort((a, b) => b.wpm - a.wpm || b.acc - a.acc);
+    let r = 0, last = null;
+    list.forEach((p, i) => { if (p.wpm !== last) { r = i + 1; last = p.wpm; } p.rank = r; });
+    return list;
+  }
+
+  function render() {
+    document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.m === mode));
+    const list = ranked();
+    const pod = document.getElementById("podium");
+    if (!list.length) {
+      pod.style.minHeight = "0";
+      pod.innerHTML = `<div class="empty" style="grid-column:1/-1">まだ記録がありません。players.txt にアカウント名を追加すると、自動で集計されます。</div>`;
+    } else {
+      pod.style.minHeight = "";
+      const top = [list[1], list[0], list[2]];
+      const cls = ["p2", "p1", "p3"], lab = [2, 1, 3];
+      pod.innerHTML = top.map((p, i) => p ? `<div class="step ${cls[i]}">
+          <a class="who" href="${prof(p.name)}" target="_blank" rel="noopener">${esc(p.name)}</a>
+          <div class="wpm num">${f2(p.wpm)}<small>wpm</small></div>
+          <div class="acc num">${f2(p.acc)}%</div>
+          <div class="block">${lab[i]}</div></div>` : `<div></div>`).join("");
+    }
+    const shown = list.filter(p => !q || p.name.toLowerCase().includes(q));
+    document.getElementById("rows").innerHTML = shown.length ? shown.map(p => `<tr>
+        <td class="rk num">${p.rank}</td>
+        <td class="nm"><a href="${prof(p.name)}" target="_blank" rel="noopener">${esc(p.name)}</a></td>
+        <td class="w num">${f2(p.wpm)}</td>
+        <td class="num">${f2(p.acc)}%</td>
+        <td class="num hide-s">${f2(p.raw)}</td>
+        <td class="num hide-s">${f2(p.consistency)}%</td>
+        <td class="num hide-s">${day(p.timestamp)}</td></tr>`).join("")
+      : `<tr><td colspan="7" style="text-align:center;color:var(--sub)">${list.length ? "該当するプレイヤーがいません" : "記録なし"}</td></tr>`;
+  }
+
+  document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => {
+    mode = b.dataset.m; try { localStorage.setItem("mode", mode); } catch {} render();
+  }));
+  document.getElementById("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); render(); });
+
+  fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+    data = d;
+    const n = d.players.length;
+    document.getElementById("upd").textContent = d.updatedAt
+      ? `最終更新 ${new Date(d.updatedAt).toLocaleString("ja-JP")} ・ 登録 ${n} 人` : `登録 ${n} 人`;
+    render();
+  }).catch(() => { document.getElementById("upd").textContent = "データを読み込めませんでした"; render(); });
+}
+</script>
+</body>
+</html>
