@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T00:03:30.081Z",
+ "updatedAt": "2026-12-06T07:41:47.936Z",
  "players": [
   {
    "name": "yutatype",
@@ -21,11 +21,11 @@
       "timestamp": 1782127481311
      },
      "60": {
-      "wpm": 183.77,
-      "acc": 96.09,
-      "raw": 194.37,
-      "consistency": 85.1,
-      "timestamp": 1794704426190
+      "wpm": 195.37,
+      "acc": 98.6,
+      "raw": 200.17,
+      "consistency": 87.31,
+      "timestamp": 1796527594567
      },
      "120": null
     },
@@ -103,11 +103,11 @@
    "pb": {
     "time": {
      "15": {
-      "wpm": 197.47,
-      "acc": 96.96,
-      "raw": 210.26,
-      "consistency": 91.2,
-      "timestamp": 1796466512512
+      "wpm": 199.87,
+      "acc": 98.43,
+      "raw": 203.86,
+      "consistency": 93.21,
+      "timestamp": 1796542647406
      },
      "30": {
       "wpm": 187.14,
@@ -673,11 +673,11 @@
       "timestamp": 1781929443075
      },
      "120": {
-      "wpm": 157.4,
-      "acc": 98.18,
-      "raw": 164.2,
-      "consistency": 82.18,
-      "timestamp": 1792295424132
+      "wpm": 160.37,
+      "acc": 94.92,
+      "raw": 172.17,
+      "consistency": 83.86,
+      "timestamp": 1796537791959
      }
     },
     "words": {
