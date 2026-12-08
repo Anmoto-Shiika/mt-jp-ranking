@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T00:14:03.385Z",
+ "updatedAt": "2026-12-08T06:07:43.032Z",
  "players": [
   {
    "name": "yutatype",
@@ -14,11 +14,11 @@
       "timestamp": 1795422557186
      },
      "30": {
-      "wpm": 188.34,
-      "acc": 97.58,
-      "raw": 197.93,
-      "consistency": 84.5,
-      "timestamp": 1782127481311
+      "wpm": 190.34,
+      "acc": 99.79,
+      "raw": 190.34,
+      "consistency": 81.32,
+      "timestamp": 1796646426095
      },
      "60": {
       "wpm": 195.37,
