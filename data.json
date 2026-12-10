@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T00:25:09.383Z",
+ "updatedAt": "2026-12-10T00:33:21.650Z",
  "players": [
   {
    "name": "yutatype",
@@ -43,6 +43,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -94,6 +95,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -145,6 +147,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": "511210901488009236",
    "discordAvatar": null
   },
@@ -196,6 +199,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -247,6 +251,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -316,6 +321,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -367,6 +373,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -436,6 +443,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -505,6 +513,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": "848305609946431509",
    "discordAvatar": null
   },
@@ -574,6 +583,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -643,6 +653,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -712,6 +723,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -739,6 +751,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -766,6 +779,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -817,6 +831,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": "1067200832501723197",
    "discordAvatar": "14927dc360ab86e3a134a49d3d16ab79"
   },
@@ -886,6 +901,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -907,6 +923,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -976,6 +993,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": "748065562864648204",
    "discordAvatar": "b262fd1459ebb4a7c39cebf352022ccb"
   },
@@ -1045,6 +1063,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1114,6 +1133,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1121,7 +1141,8 @@
    "name": "Ruki_typing",
    "alias": "Ruki",
    "pb": {},
-   "ok": false
+   "ok": false,
+   "joinedAt": 0
   },
   {
    "name": "feetlove0931",
@@ -1189,6 +1210,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": "1407001617768644669",
    "discordAvatar": "a325a29910c0ad52d46f9926c6ec71b9"
   },
@@ -1258,6 +1280,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": "176716772664279040",
    "discordAvatar": "169bcfd56bf05b074c3c889312b2e72f"
   },
@@ -1309,6 +1332,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": "534685445674500106",
    "discordAvatar": null
   },
@@ -1342,6 +1366,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1375,6 +1400,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1444,6 +1470,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1477,6 +1504,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": "982995805935906887",
    "discordAvatar": "a2643156ba31f3f527dfc358361375e3"
   },
@@ -1522,6 +1550,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1555,6 +1584,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1588,6 +1618,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1621,6 +1652,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1666,6 +1698,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1693,6 +1726,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1732,6 +1766,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
   },
@@ -1765,6 +1800,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": "237887316021084162",
    "discordAvatar": null
   },
@@ -1834,6 +1870,7 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
    "discordId": "87345304428376064",
    "discordAvatar": null
   },
@@ -1861,6 +1898,53 @@
     }
    },
    "ok": true,
+   "joinedAt": 0,
+   "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "rencon3621",
+   "alias": "れんこん",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 147.99,
+      "acc": 95.98,
+      "raw": 159.19,
+      "consistency": 87.86,
+      "timestamp": 1746280786413
+     },
+     "30": {
+      "wpm": 140.4,
+      "acc": 96.77,
+      "raw": 147.6,
+      "consistency": 86.09,
+      "timestamp": 1746280000500
+     },
+     "60": {
+      "wpm": 128.41,
+      "acc": 97.9,
+      "raw": 132.81,
+      "consistency": 81.63,
+      "timestamp": 1776598087340
+     },
+     "120": null
+    },
+    "words": {
+     "10": {
+      "wpm": 201.35,
+      "acc": 100,
+      "raw": 201.35,
+      "consistency": 90.02,
+      "timestamp": 1754980644240
+     },
+     "25": null,
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "joinedAt": 1796862701506,
    "discordId": null,
    "discordAvatar": null
   }
