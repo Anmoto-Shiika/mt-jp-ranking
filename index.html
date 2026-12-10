@@ -56,7 +56,8 @@ th:nth-child(2),td:nth-child(2){text-align:left;width:100%}
 tbody tr:nth-child(odd) td{background:var(--subalt)}
 tbody tr.new td{background:rgba(226,183,20,.10)}
 tr.new td.dt{color:var(--main)}
-.nb{font-style:normal;display:inline-block;margin-left:8px;padding:0 6px;border-radius:4px;background:var(--main);color:var(--bg);font-size:11px;font-weight:700;line-height:18px;vertical-align:2px}
+.nb{display:none}
+@media(max-width:520px){.nb{font-style:normal;display:inline-block;margin-left:8px;padding:0 6px;border-radius:4px;background:var(--main);color:var(--bg);font-size:11px;font-weight:700;line-height:18px;vertical-align:2px}}
 .recent{background:var(--subalt);border-radius:10px;padding:12px 14px;margin:0 0 18px}
 .recent h2{font-size:13px;font-weight:400;color:var(--sub);margin:0 0 6px}
 .recent ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:var(--nw,max-content) max-content max-content 1fr;gap:4px 14px;align-items:baseline;font-size:14px}
