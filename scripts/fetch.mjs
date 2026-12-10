@@ -40,6 +40,16 @@ function best(list) {
   return r ? { wpm: r.wpm, acc: r.acc, raw: r.raw, consistency: r.consistency, timestamp: r.timestamp } : null;
 }
 
+// 対策2: 歴代ランキングなので記録を下げない。新しい記録が前回より低いか空なら前回の記録を残す
+const keepBetter = (now, before) => !before ? now : !now ? before : (now.wpm >= before.wpm ? now : before);
+// 前回の記録（time だけだった旧形式のデータにも対応）
+const oldPb = (old, mode, m) => {
+  const pb = old?.pb;
+  if (!pb) return null;
+  if (pb[mode] && typeof pb[mode] === "object" && !("wpm" in pb[mode])) return pb[mode][m] || null;
+  return mode === "time" ? pb[m] || null : null;
+};
+
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const players = [];
 // ランキングに追加された日時。前回のデータにいなかった人だけ今の時刻を入れる
@@ -57,10 +67,13 @@ for (const { name, alias } of entries) {
     });
     if (!res.ok) throw new Error("HTTP " + res.status);
     const { data } = await res.json();
+    // 対策1: データの形が想定と違うときは失敗扱いにして、前回の記録を残す
+    if (!data || typeof data.personalBests !== "object" || data.personalBests === null)
+      throw new Error("自己ベストの項目が見つからない（データの形が変わった可能性）");
     const pb = {};
     for (const [mode, list] of Object.entries(MODES)) {
       pb[mode] = {};
-      for (const m of list) pb[mode][m] = best(data?.personalBests?.[mode]?.[m]);
+      for (const m of list) pb[mode][m] = keepBetter(best(data.personalBests[mode]?.[m]), oldPb(old, mode, m));
     }
     players.push({
       name: data?.name || name, alias, pb, ok: true, joinedAt: joined(old),
