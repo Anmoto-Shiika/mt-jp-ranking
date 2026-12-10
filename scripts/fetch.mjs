@@ -11,7 +11,8 @@ const ONLY = (process.env.ONLY || "").trim().toLowerCase();
 const entries = [];
 const seen = new Set();
 for (const line of (await readFile("players.txt", "utf8")).split(/\r?\n/)) {
-  const t = line.trim();
+  // コピー＆ペーストで紛れ込む見えない文字（ゼロ幅スペースなど）を取り除く
+  const t = line.replace(/[\u200B-\u200D\u2060\uFEFF]/g, "").trim();
   if (!t || t.startsWith("#")) continue;
   const [name, ...rest] = t.split(/\s+/);
   if (seen.has(name.toLowerCase())) continue;
@@ -41,10 +42,15 @@ function best(list) {
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const players = [];
+// ランキングに追加された日時。前回のデータにいなかった人だけ今の時刻を入れる
+// （この仕組みを入れる前から登録済みの人や、初回の集計では 0 = 不明）
+const NOW = Date.now();
+const firstRun = Object.keys(prev).length === 0;
+const joined = old => old ? (old.joinedAt ?? 0) : (firstRun ? 0 : NOW);
 
 for (const { name, alias } of entries) {
   const old = prev[name.toLowerCase()];
-  if (ONLY && name.toLowerCase() !== ONLY && old) { players.push({ ...old, alias }); continue; }
+  if (ONLY && name.toLowerCase() !== ONLY && old) { players.push({ ...old, alias, joinedAt: joined(old) }); continue; }
   try {
     const res = await fetch(API + encodeURIComponent(name) + "/profile", {
       headers: { "User-Agent": "jp-monkeytype-ranking (GitHub Actions)" }
@@ -57,13 +63,13 @@ for (const { name, alias } of entries) {
       for (const m of list) pb[mode][m] = best(data?.personalBests?.[mode]?.[m]);
     }
     players.push({
-      name: data?.name || name, alias, pb, ok: true,
+      name: data?.name || name, alias, pb, ok: true, joinedAt: joined(old),
       discordId: data?.discordId || null, discordAvatar: data?.discordAvatar || null
     });
     console.log("ok   ", name);
   } catch (e) {
     // 取得に失敗したら前回の記録を残す
-    players.push(old ? { ...old, alias, ok: false } : { name, alias, pb: {}, ok: false });
+    players.push(old ? { ...old, alias, joinedAt: joined(old), ok: false } : { name, alias, pb: {}, joinedAt: joined(old), ok: false });
     console.log("fail ", name, e.message);
   }
   await sleep(WAIT_MS);

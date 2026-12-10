@@ -55,17 +55,17 @@ td{padding:8px 10px;text-align:right;white-space:nowrap}
 th:nth-child(2),td:nth-child(2){text-align:left;width:100%}
 tbody tr:nth-child(odd) td{background:var(--subalt)}
 tbody tr.new td{background:rgba(226,183,20,.10)}
-tbody tr.new td:first-child{box-shadow:inset 3px 0 0 var(--main)}
 tr.new td.dt{color:var(--main)}
 .nb{font-style:normal;display:inline-block;margin-left:8px;padding:0 6px;border-radius:4px;background:var(--main);color:var(--bg);font-size:11px;font-weight:700;line-height:18px;vertical-align:2px}
 .recent{background:var(--subalt);border-radius:10px;padding:12px 14px;margin:0 0 18px}
 .recent h2{font-size:13px;font-weight:400;color:var(--sub);margin:0 0 6px}
-.recent ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:max-content max-content max-content 1fr;gap:4px 14px;align-items:baseline;font-size:14px}
+.recent ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:var(--nw,max-content) max-content max-content 1fr;gap:4px 14px;align-items:baseline;font-size:14px}
 .recent li{display:contents}
 .recent li b{font-weight:500;color:var(--text)}
 .recent li a:hover b{color:var(--main)}
-.recent .md{color:var(--sub);font-size:12px}
-.recent .v{color:var(--main);text-align:right;font-variant-numeric:tabular-nums}
+.recent .md{color:var(--sub);font-size:12px;min-width:9ch}
+.recent .v{color:var(--main);text-align:right;font-variant-numeric:tabular-nums;min-width:10ch}
+.recent .jv{grid-column:span 2;color:var(--text);font-family:"Noto Sans JP",sans-serif;font-size:13px}
 .recent .ago{color:var(--sub);font-size:12px;text-align:right}
 @media(max-width:520px){.recent ul{grid-template-columns:max-content max-content 1fr;gap:0 12px}.recent li a{grid-column:1/-1;margin-top:6px}.recent li:first-child a{margin-top:0}}
 .recent button{background:none;border:0;color:var(--sub);font-size:12px;padding:6px 0 0;cursor:pointer;text-decoration:underline}
@@ -91,7 +91,7 @@ footer a{text-decoration:underline}
     <h1>歴代ランキング <span style="color:var(--sub)">english</span></h1>
     <span class="upd" id="upd">読み込み中…</span>
   </div>
-  <section class="recent" id="recent" hidden aria-label="最近の自己ベスト更新"><h2>最近の自己ベスト更新（7日以内）</h2><ul id="rlist"></ul><button type="button" id="rmore" hidden>すべて表示</button></section>
+  <section class="recent" id="recent" hidden aria-label="最近の更新"><h2>最近の更新（7日以内）</h2><ul id="rlist"></ul><button type="button" id="rmore" hidden>すべて表示</button></section>
   <div class="tabs" role="tablist" id="modes">
     <button class="btn" data-mode="time" role="tab">time</button>
     <button class="btn" data-mode="words" role="tab">words</button>
@@ -167,18 +167,27 @@ footer a{text-decoration:underline}
 
   function recent() {
     const items = [];
-    for (const p of data.players) for (const [md, ls] of Object.entries(OPTS)) for (const l of ls) {
-      const r = pbOf(p, md, l);
-      if (r && isNew(r.timestamp)) items.push({ p, md, l, r });
+    for (const p of data.players) {
+      let any = false;
+      for (const [md, ls] of Object.entries(OPTS)) for (const l of ls) {
+        const r = pbOf(p, md, l);
+        if (r) any = true;
+        if (r && isNew(r.timestamp)) items.push({ p, md, l, r, t: r.timestamp });
+      }
+      if (any && isNew(p.joinedAt)) items.push({ p, join: true, t: p.joinedAt });
     }
-    items.sort((a, b) => b.r.timestamp - a.r.timestamp);
+    items.sort((a, b) => b.t - a.t);
     const box = document.getElementById("recent");
     box.hidden = !items.length;
     const shown = showAll ? items : items.slice(0, 5);
+    // 名前の列は、隠れている分も含めた全件で一番長い名前に合わせて固定（等幅フォントなので文字数で決まる）
+    const longest = Math.max(4, ...items.map(x => [...x.p.name].length));
+    document.getElementById("rlist").style.setProperty("--nw", longest + "ch");
     document.getElementById("rlist").innerHTML = shown.map(x => `<li>
       <a href="${prof(x.p.name)}" target="_blank" rel="noopener"><b>${esc(x.p.name)}</b></a>
-      <span class="md">${x.md} ${x.l}</span><span class="v">${f2(x.r.wpm)} wpm</span>
-      <span class="ago">${ago(x.r.timestamp)}</span></li>`).join("");
+      ${x.join ? `<span class="jv">ランキングに参加</span>`
+               : `<span class="md">${x.md} ${x.l}</span><span class="v">${f2(x.r.wpm)} wpm</span>`}
+      <span class="ago">${ago(x.t)}</span></li>`).join("");
     const more = document.getElementById("rmore");
     more.hidden = items.length <= 5;
     more.textContent = showAll ? "閉じる" : `すべて表示（${items.length}件）`;
