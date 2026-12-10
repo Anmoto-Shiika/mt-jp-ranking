@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T03:45:18.479Z",
+ "updatedAt": "2026-12-10T00:15:20.057Z",
  "players": [
   {
    "name": "yutatype",
@@ -1855,6 +1855,51 @@
     },
     "words": {
      "10": null,
+     "25": null,
+     "50": null,
+     "100": null
+    }
+   },
+   "ok": true,
+   "discordId": null,
+   "discordAvatar": null
+  },
+  {
+   "name": "rencon3621",
+   "alias": "れんこん",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 147.99,
+      "acc": 95.98,
+      "raw": 159.19,
+      "consistency": 87.86,
+      "timestamp": 1746280786413
+     },
+     "30": {
+      "wpm": 140.4,
+      "acc": 96.77,
+      "raw": 147.6,
+      "consistency": 86.09,
+      "timestamp": 1746280000500
+     },
+     "60": {
+      "wpm": 128.41,
+      "acc": 97.9,
+      "raw": 132.81,
+      "consistency": 81.63,
+      "timestamp": 1776598087340
+     },
+     "120": null
+    },
+    "words": {
+     "10": {
+      "wpm": 201.35,
+      "acc": 100,
+      "raw": 201.35,
+      "consistency": 90.02,
+      "timestamp": 1754980644240
+     },
      "25": null,
      "50": null,
      "100": null
