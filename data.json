@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T07:39:27.164Z",
+ "updatedAt": "2026-12-11T09:15:56.522Z",
  "players": [
   {
    "name": "yutatype",
@@ -663,11 +663,11 @@
    "pb": {
     "time": {
      "15": {
-      "wpm": 206.13,
+      "wpm": 207.06,
       "acc": 100,
-      "raw": 206.13,
-      "consistency": 90.23,
-      "timestamp": 1796398026269
+      "raw": 207.06,
+      "consistency": 87.95,
+      "timestamp": 1796975286156
      },
      "30": {
       "wpm": 199.2,
@@ -677,27 +677,27 @@
       "timestamp": 1796887907839
      },
      "60": {
-      "wpm": 172.37,
-      "acc": 98.75,
-      "raw": 176.37,
-      "consistency": 86.78,
-      "timestamp": 1781929443075
+      "wpm": 179.2,
+      "acc": 98.19,
+      "raw": 188.2,
+      "consistency": 87.99,
+      "timestamp": 1796978015985
      },
      "120": {
-      "wpm": 160.37,
-      "acc": 94.92,
-      "raw": 172.17,
-      "consistency": 83.86,
-      "timestamp": 1796537791959
+      "wpm": 165.99,
+      "acc": 96.16,
+      "raw": 177.49,
+      "consistency": 80.66,
+      "timestamp": 1796978332203
      }
     },
     "words": {
      "10": {
-      "wpm": 240,
+      "wpm": 255.42,
       "acc": 100,
-      "raw": 240,
-      "consistency": 80,
-      "timestamp": 1781328574985
+      "raw": 255.42,
+      "consistency": 95.24,
+      "timestamp": 1796914519142
      },
      "25": {
       "wpm": 212.96,
@@ -714,11 +714,11 @@
       "timestamp": 1792294979812
      },
      "100": {
-      "wpm": 175.78,
-      "acc": 99.23,
-      "raw": 180.28,
-      "consistency": 88.13,
-      "timestamp": 1792294801919
+      "wpm": 179.8,
+      "acc": 99.05,
+      "raw": 187.31,
+      "consistency": 88.24,
+      "timestamp": 1796914378569
      }
     }
    },
