@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T09:33:47.470Z",
+ "updatedAt": "2026-12-12T11:07:38.378Z",
  "players": [
   {
    "name": "yutatype",
@@ -1953,6 +1953,76 @@
    "joinedAt": 1796862701506,
    "discordId": null,
    "discordAvatar": null
+  },
+  {
+   "name": "sumadoratyper",
+   "alias": "sumadoratyper",
+   "pb": {
+    "time": {
+     "15": {
+      "wpm": 193.6,
+      "acc": 98.4,
+      "raw": 200,
+      "consistency": 90.79,
+      "timestamp": 1795778127272
+     },
+     "30": {
+      "wpm": 170,
+      "acc": 97.07,
+      "raw": 177.6,
+      "consistency": 88.38,
+      "timestamp": 1677684682501
+     },
+     "60": {
+      "wpm": 165.6,
+      "acc": 95.45,
+      "raw": 178.8,
+      "consistency": 84.6,
+      "timestamp": 1696317850958
+     },
+     "120": {
+      "wpm": 133.8,
+      "acc": 95.31,
+      "raw": 146.3,
+      "consistency": 81.86,
+      "timestamp": 1620014275871
+     }
+    },
+    "words": {
+     "10": {
+      "wpm": 238.17,
+      "acc": 100,
+      "raw": 238.17,
+      "consistency": 77.74,
+      "timestamp": 1672893441391
+     },
+     "25": {
+      "wpm": 171.23,
+      "acc": 100,
+      "raw": 171.23,
+      "consistency": 86.2,
+      "timestamp": 1663978676412
+     },
+     "50": {
+      "wpm": 168.78,
+      "acc": 98.14,
+      "raw": 178.05,
+      "consistency": 77.87,
+      "timestamp": 1674549873329
+     },
+     "100": {
+      "wpm": 133.7,
+      "acc": 90.58,
+      "raw": 159.54,
+      "consistency": 84.47,
+      "timestamp": 1663990946507
+     }
+    }
+   },
+   "ok": true,
+   "joinedAt": 1797073554559,
+   "discordId": "1051380059983855687",
+   "discordAvatar": "b1e84469ea72bb8dc8fa4553b2cfacbc"
   }
  ]
 }
