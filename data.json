@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T09:15:56.522Z",
+ "updatedAt": "2026-12-12T09:33:47.470Z",
  "players": [
   {
    "name": "yutatype",
@@ -663,11 +663,11 @@
    "pb": {
     "time": {
      "15": {
-      "wpm": 207.06,
+      "wpm": 207.86,
       "acc": 100,
-      "raw": 207.06,
-      "consistency": 87.95,
-      "timestamp": 1796975286156
+      "raw": 207.86,
+      "consistency": 85.76,
+      "timestamp": 1796993898450
      },
      "30": {
       "wpm": 199.2,
@@ -732,7 +732,13 @@
    "alias": "KAGEROU",
    "pb": {
     "time": {
-     "15": null,
+     "15": {
+      "wpm": 147.1,
+      "acc": 97.35,
+      "raw": 147.1,
+      "consistency": 78.94,
+      "timestamp": 1797063239405
+     },
      "30": null,
      "60": null,
      "120": null
