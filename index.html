@@ -60,15 +60,16 @@ tr.new td.dt{color:var(--main)}
 @media(max-width:520px){.nb{font-style:normal;display:inline-block;margin-left:8px;padding:0 6px;border-radius:4px;background:var(--main);color:var(--bg);font-size:11px;font-weight:700;line-height:18px;vertical-align:2px}}
 .recent{background:var(--subalt);border-radius:10px;padding:12px 14px;margin:0 0 18px}
 .recent h2{font-size:13px;font-weight:400;color:var(--sub);margin:0 0 6px}
-.recent ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:var(--nw,max-content) max-content max-content 1fr;gap:4px 14px;align-items:baseline;font-size:14px}
+.recent ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:var(--nw,max-content) max-content max-content max-content 1fr;gap:4px 14px;align-items:baseline;font-size:14px}
 .recent li{display:contents}
 .recent li b{font-weight:500;color:var(--text)}
 .recent li a:hover b{color:var(--main)}
 .recent .md{color:var(--sub);font-size:12px;min-width:9ch}
 .recent .v{color:var(--main);text-align:right;font-variant-numeric:tabular-nums;min-width:10ch}
-.recent .jv{grid-column:span 2;color:var(--text);font-family:"Noto Sans JP",sans-serif;font-size:13px}
+.recent .jv{grid-column:span 3;color:var(--text);font-family:"Noto Sans JP",sans-serif;font-size:13px}
+.recent .pv{color:var(--sub);text-align:right;font-variant-numeric:tabular-nums;min-width:9ch;white-space:nowrap}
 .recent .ago{color:var(--sub);font-size:12px;text-align:right}
-@media(max-width:520px){.recent ul{grid-template-columns:max-content max-content 1fr;gap:0 12px}.recent li a{grid-column:1/-1;margin-top:6px}.recent li:first-child a{margin-top:0}}
+@media(max-width:520px){.recent ul{grid-template-columns:max-content max-content max-content 1fr;gap:0 12px}.recent li a{grid-column:1/-1;margin-top:6px}.recent li:first-child a{margin-top:0}}
 .recent button{background:none;border:0;color:var(--sub);font-size:12px;padding:6px 0 0;cursor:pointer;text-decoration:underline}
 tbody tr td:first-child{border-radius:8px 0 0 8px}
 tbody tr td:last-child{border-radius:0 8px 8px 0}
@@ -187,7 +188,7 @@ footer a{text-decoration:underline}
     document.getElementById("rlist").innerHTML = shown.map(x => `<li>
       <a href="${prof(x.p.name)}" target="_blank" rel="noopener"><b>${esc(x.p.name)}</b></a>
       ${x.join ? `<span class="jv">ランキングに参加</span>`
-               : `<span class="md">${x.md} ${x.l}</span><span class="v">${f2(x.r.wpm)} wpm</span>`}
+               : `<span class="md">${x.md} ${x.l}</span><span class="pv">${x.r.prev ? `${f2(x.r.prev.wpm)} →` : ""}</span><span class="v">${f2(x.r.wpm)} wpm</span>`}
       <span class="ago">${ago(x.t)}</span></li>`).join("");
     const more = document.getElementById("rmore");
     more.hidden = items.length <= 5;

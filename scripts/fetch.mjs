@@ -41,7 +41,12 @@ function best(list) {
 }
 
 // 対策2: 歴代ランキングなので記録を下げない。新しい記録が前回より低いか空なら前回の記録を残す
-const keepBetter = (now, before) => !before ? now : !now ? before : (now.wpm >= before.wpm ? now : before);
+// 更新したときは、更新前の記録を prev に残す（「最近の更新」で 旧wpm → 新wpm と出すため）
+const keepBetter = (now, before) => {
+  if (!before) return now;
+  if (!now || now.wpm <= before.wpm) return before;
+  return { ...now, prev: { wpm: before.wpm, timestamp: before.timestamp } };
+};
 // 前回の記録（time だけだった旧形式のデータにも対応）
 const oldPb = (old, mode, m) => {
   const pb = old?.pb;
