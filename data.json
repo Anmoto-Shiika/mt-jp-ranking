@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T21:59:29.889Z",
+ "updatedAt": "2026-12-19T21:17:27.724Z",
  "players": [
   {
    "name": "yutatype",
@@ -719,18 +719,26 @@
       "timestamp": 1783604018384
      },
      "50": {
-      "wpm": 188.17,
-      "acc": 95.88,
-      "raw": 205.91,
-      "consistency": 90.54,
-      "timestamp": 1792294979812
+      "wpm": 205.22,
+      "acc": 97.04,
+      "raw": 211.49,
+      "consistency": 91.56,
+      "timestamp": 1797675802838,
+      "prev": {
+       "wpm": 188.17,
+       "timestamp": 1792294979812
+      }
      },
      "100": {
-      "wpm": 179.8,
-      "acc": 99.05,
-      "raw": 187.31,
-      "consistency": 88.24,
-      "timestamp": 1796914378569
+      "wpm": 182.83,
+      "acc": 99.03,
+      "raw": 188.72,
+      "consistency": 86.43,
+      "timestamp": 1797675673700,
+      "prev": {
+       "wpm": 179.8,
+       "timestamp": 1796914378569
+      }
      }
     }
    },
