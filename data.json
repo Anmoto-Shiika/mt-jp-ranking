@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:34:57.145Z",
+ "updatedAt": "2026-12-22T23:05:44.867Z",
  "players": [
   {
    "name": "yutatype",
@@ -797,14 +797,14 @@
     },
     "words": {
      "10": {
-      "wpm": 182.46,
+      "wpm": 200,
       "acc": 100,
-      "raw": 182.46,
-      "consistency": 91.5,
-      "timestamp": 1797137982965,
+      "raw": 200,
+      "consistency": 92.04,
+      "timestamp": 1797917654553,
       "prev": {
-       "wpm": 174.02,
-       "timestamp": 1796472354322
+       "wpm": 182.46,
+       "timestamp": 1797137982965
       }
      },
      "25": {
