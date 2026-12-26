@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T22:54:06.002Z",
+ "updatedAt": "2026-12-26T21:49:31.127Z",
  "players": [
   {
    "name": "yutatype",
@@ -189,11 +189,15 @@
       "timestamp": 1792749061696
      },
      "60": {
-      "wpm": 138.6,
-      "acc": 93.6,
-      "raw": 155.4,
-      "consistency": 77.89,
-      "timestamp": 1796467672237
+      "wpm": 141.95,
+      "acc": 95.65,
+      "raw": 154.55,
+      "consistency": 79.17,
+      "timestamp": 1798285045171,
+      "prev": {
+       "wpm": 138.6,
+       "timestamp": 1796467672237
+      }
      },
      "120": null
     },
@@ -699,11 +703,15 @@
       "timestamp": 1796887907839
      },
      "60": {
-      "wpm": 179.2,
-      "acc": 98.19,
-      "raw": 188.2,
-      "consistency": 87.99,
-      "timestamp": 1796978015985
+      "wpm": 184.77,
+      "acc": 96.63,
+      "raw": 195.97,
+      "consistency": 88.35,
+      "timestamp": 1798302500321,
+      "prev": {
+       "wpm": 179.2,
+       "timestamp": 1796978015985
+      }
      },
      "120": {
       "wpm": 165.99,
@@ -729,25 +737,25 @@
       "timestamp": 1783604018384
      },
      "50": {
-      "wpm": 205.22,
-      "acc": 97.04,
-      "raw": 211.49,
-      "consistency": 91.56,
-      "timestamp": 1797675802838,
+      "wpm": 209.33,
+      "acc": 100,
+      "raw": 209.33,
+      "consistency": 93.15,
+      "timestamp": 1798302019697,
       "prev": {
-       "wpm": 188.17,
-       "timestamp": 1792294979812
+       "wpm": 205.22,
+       "timestamp": 1797675802838
       }
      },
      "100": {
-      "wpm": 190.13,
-      "acc": 97.55,
-      "raw": 198.75,
-      "consistency": 90.66,
-      "timestamp": 1797746251048,
+      "wpm": 199.6,
+      "acc": 98.62,
+      "raw": 205.67,
+      "consistency": 91.25,
+      "timestamp": 1798301798637,
       "prev": {
-       "wpm": 182.83,
-       "timestamp": 1797675673700
+       "wpm": 190.13,
+       "timestamp": 1797746251048
       }
      }
     }
@@ -774,21 +782,25 @@
       }
      },
      "30": {
-      "wpm": 124.36,
-      "acc": 97.81,
-      "raw": 124.36,
-      "consistency": 71.02,
-      "timestamp": 1797148408582
+      "wpm": 150.35,
+      "acc": 96.95,
+      "raw": 155.15,
+      "consistency": 83.82,
+      "timestamp": 1798285326003,
+      "prev": {
+       "wpm": 124.36,
+       "timestamp": 1797148408582
+      }
      },
      "60": {
-      "wpm": 134.2,
-      "acc": 97.96,
-      "raw": 134.4,
-      "consistency": 74.47,
-      "timestamp": 1797767056132,
+      "wpm": 143,
+      "acc": 97.84,
+      "raw": 145.6,
+      "consistency": 76.15,
+      "timestamp": 1798284565910,
       "prev": {
-       "wpm": 116.18,
-       "timestamp": 1797152215103
+       "wpm": 134.2,
+       "timestamp": 1797767056132
       }
      },
      "120": {
@@ -801,14 +813,14 @@
     },
     "words": {
      "10": {
-      "wpm": 200,
+      "wpm": 208.4,
       "acc": 100,
-      "raw": 200,
-      "consistency": 92.04,
-      "timestamp": 1797917654553,
+      "raw": 208.4,
+      "consistency": 93.38,
+      "timestamp": 1798284984523,
       "prev": {
-       "wpm": 182.46,
-       "timestamp": 1797137982965
+       "wpm": 200,
+       "timestamp": 1797917654553
       }
      },
      "25": {
