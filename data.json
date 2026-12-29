@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T22:16:31.320Z",
+ "updatedAt": "2026-12-29T01:54:10.497Z",
  "players": [
   {
    "name": "yutatype",
@@ -104,7 +104,7 @@
      "100": null
     }
    },
-   "ok": true,
+   "ok": false,
    "joinedAt": 0,
    "discordId": null,
    "discordAvatar": null
